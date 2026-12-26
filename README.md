@@ -110,7 +110,7 @@ The client-approved imagery was retained as concept imagery, not represented as 
 ```bash
 npm test
 npm run build
-npm run test:integration
+npm run test:integration 
 ```
 
 The SMTP integration test creates a temporary, local authenticated TLS SMTP sink (requires openssl), runs the actual Next.js server, verifies the recipient, Reply-To and message, and confirms invalid inputs are rejected. It never sends email to a real external address. Build with production SITE_URL to verify SEO and use a staging SITE_NOINDEX setting for review deployments.
