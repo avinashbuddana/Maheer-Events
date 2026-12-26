@@ -1,0 +1,141 @@
+import { Header, Footer, HomeFAQ } from "../components/Shell.jsx";
+import ContactForm from "../components/ContactForm.jsx";
+export default function Page_nl_verjaardag_decoratie() {
+  const locale = "nl",
+    event = "birthday";
+  return (
+    <>
+      <a href={"#main"} className={"skip"}>
+        {"Direct naar inhoud"}
+      </a>
+      <Header locale={locale} event={event} />
+      <main id={"main"}>
+        <div className={"shell service-page"}>
+          <nav className={"breadcrumbs"} aria-label={"Breadcrumb"}>
+            <a href={"/nl"}>{"Home"}</a>
+            <span aria-hidden={"true"}>{"/"}</span>
+            <a href={"/nl#events"}>{"Vieringen"}</a>
+            <span aria-hidden={"true"}>{"/"}</span>
+            <span>{"Verjaardagen"}</span>
+          </nav>
+          <section className={"detail-hero"}>
+            <div>
+              <p className={"eyebrow"}>{"Nederland & Duitsland"}</p>
+              <h1>{"Verjaardag decoratie & feeststyling"}</h1>
+              <p>
+                {
+                  "Een bijzondere verjaardag verdient een ruimte die past bij de jarige. We brengen een blikvanger, tafeldetails, bloemen en licht samen in een persoonlijk kleurenpalet."
+                }
+              </p>
+              <a className={"button"} href={"/nl?event=birthday#contact"}>
+                {"Aanvragen →"}
+              </a>
+            </div>
+            <figure className={"detail-photo "}>
+              <img
+                src={"/r/wedding_table.jpg"}
+                alt={"Verjaardag decoratie & feeststyling – Conceptstudie"}
+                fetchPriority={"high"}
+              />
+              <figcaption>{"Conceptstudie"}</figcaption>
+            </figure>
+          </section>
+        </div>
+        {"\n"}
+        <section className={"detail-intro"}>
+          <div className={"shell detail-intro-grid"}>
+            <div>
+              <h2>{"Wat we stylen"}</h2>
+              <p style={{ marginTop: "20px" }}>
+                {
+                  "Voor een intiem diner of een groot verjaardagsfeest bespreken we de locatie, gasten, sfeer en belangrijke momenten zoals de taart of ontvangst. Het concept sluit daarop aan."
+                }
+              </p>
+              <a className={"textlink"} href={"/nl/3d-event-designstudio?event=birthday#studio"}>
+                {"Ontdek de virtuele designstudio →"}
+              </a>
+            </div>
+            <div>
+              <ul className={"detail-feature-list"}>
+                <li>{"Opvallende achtergrond"}</li>
+                <li>{"Taart & tafeldecoratie"}</li>
+                <li>{"Sfeerverlichting"}</li>
+              </ul>
+              <p style={{ marginTop: "18px", fontSize: "14px" }}>
+                {
+                  "Afhankelijk van locatie, beschikbaarheid en persoonlijke offerte."
+                }
+              </p>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className={"shell detail-faq"}>
+          <h2>{"Veelgestelde vragen"}</h2>
+          <div>
+            <details>
+              <summary>
+                {
+                  "Stylen jullie verjaardagen voor volwassenen en familiefeesten?"
+                }
+              </summary>
+              <p>
+                {
+                  "Ja. We bespreken de gelegenheid en gasten om een passende visuele richting te creëren."
+                }
+              </p>
+            </details>
+            <details>
+              <summary>
+                {"Kan het kleurenpalet aansluiten bij een thema?"}
+              </summary>
+              <p>
+                {
+                  "Deel je inspiratie en favoriete kleuren. We kunnen het ontwerp op een harmonieus palet baseren."
+                }
+              </p>
+            </details>
+          </div>
+        </section>
+        {"\n"}
+        <section className={"related-section"}>
+          <div className={"shell"}>
+            <h2>{"Andere vieringen"}</h2>
+            <div className={"related-list"}>
+              <a href={"/nl/bruiloft-decoratie-bloemen"}>
+                {"Bruiloften "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+              <a href={"/nl/verloving-decoratie"}>
+                {"Verlovingen "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+              <a href={"/nl/mehndi-nikah-decoratie"}>
+                {"Mehndi & Nikah "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+              <a href={"/nl/baby-bridalshower-decoratie"}>
+                {"Baby- & bridalshowers "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+              <a href={"/nl/bedrijfsevent-decoratie"}>
+                {"Bedrijfsevents "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        {"\n"}
+        <section className={"detail-cta"}>
+          <div className={"shell"}>
+            <h2>{"Vertel ons over jouw plannen"}</h2>
+            <a className={"button"} href={"/nl?event=birthday#contact"}>
+              {"Aanvragen →"}
+            </a>
+          </div>
+        </section>
+      </main>
+      <Footer locale={locale} />
+    </>
+  );
+}

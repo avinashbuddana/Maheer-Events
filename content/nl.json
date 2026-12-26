@@ -1,0 +1,321 @@
+{
+  "t": {
+    "meta": "Luxe bloemendesign en eventstyling in Nederland en Duitsland.",
+    "skip": "Direct naar inhoud",
+    "events": "Vieringen",
+    "gallery": "Inspiratie",
+    "about": "Ons verhaal",
+    "studio": "3D-designstudio",
+    "contact": "Aanvragen",
+    "menu": "Menu",
+    "region": "Nederland & Duitsland",
+    "heroEyebrow": "Bloemendesign & bijzondere vieringen",
+    "heroTitle": "Eventstyling<br><em>met gevoel.</em>",
+    "heroText": "Bruiloftsbloemen, bloeminstallaties en persoonlijke vieringen in Nederland en Duitsland.",
+    "heroCta": "Plan jouw evenement",
+    "heroAi": "Ontwerp jouw event",
+    "motionPause": "Animatie pauzeren",
+    "motionPlay": "Animatie inschakelen",
+    "bloomLabel": "Het bloemenatelier",
+    "bloomHero": "Ontdek het 3D-atelier",
+    "bloomTitle": "Elke bloem, <em>een expressie.</em>",
+    "bloomText": "Zie een sculpturale roos in drie dimensies opengaan. Ontdek de vorm en bedenk daarna je eigen bloemcompositie in onze virtuele decorstudio.",
+    "bloomCanvas": "Interactieve 3D-bloemensculptuur",
+    "bloomView": "Sleep om te verkennen · draai met pijltjestoetsen",
+    "bloomStill": "Bloemensculptuurstudie",
+    "bloomReplay": "Bloei opnieuw afspelen",
+    "bloomLeft": "Draai naar links",
+    "bloomRight": "Draai naar rechts",
+    "bloomSlider": "Ontwikkeling van de bloei",
+    "bloomLoading": "3D-sculptuur laden…",
+    "bloomFallback": "3D is niet beschikbaar. Bekijk de bloemstudie.",
+    "heroCaption": "Floraal conceptbeeld",
+    "heroAlt": "Concept van een bruiloftstafel bij kaarslicht met ivoorkleurige en bordeauxrode bloemen in een historisch landhuis",
+    "florals": "Bloeminstallaties",
+    "tables": "Tafeldecoratie",
+    "light": "Sfeervolle verlichting",
+    "servicesTitle": "Een viering zo <em>uniek</em> als jij.",
+    "servicesText": "Van het eerste welkom tot de laatste kaars: we creëren een doordacht ontwerp voor iedere gelegenheid.",
+    "discover": "Ontdek de styling",
+    "studioLabel": "Virtuele decorplanner",
+    "studioTitle": "Bedenk het. <em>Zie het.</em> Maak het eigen.",
+    "studioText": "Ontdek kleuren, bloemdetails en een virtuele locatie vóór je eerste gesprek. Maak in enkele minuten een concept en deel het met Maheer.",
+    "demo": "Interactieve conceptdemo · lokale generatie",
+    "brief": "Beschrijf jouw viering",
+    "placeholder": "Bijv. Een romantische tuinbruiloft voor 80 gasten in ivoor en blush, met lichtslingers.",
+    "example": "Probeer een voorbeeld",
+    "eventType": "Type evenement",
+    "venue": "Type locatie",
+    "guests": "Gasten",
+    "style": "Ontwerpstijl",
+    "palette": "Kleurenpalet",
+    "auto": "Uit jouw beschrijving",
+    "generate": "Genereer mijn concept",
+    "generating": "Concept wordt gemaakt…",
+    "preview": "Virtuele locatie",
+    "previewNote": "Conceptweergave · niet op schaal",
+    "drag": "Sleep om te draaien · tik om aan te passen · pijltjestoetsen werken ook",
+    "rotate": "Automatisch draaien",
+    "camera": "Andere weergave",
+    "zoomIn": "Inzoomen",
+    "zoomOut": "Uitzoomen",
+    "fallback": "3D is niet beschikbaar op dit apparaat. Jouw stylingconcept staat hieronder.",
+    "fallbackPhoto": "Referentieconcept, geen gegenereerde render",
+    "concept": "Jouw stylingconcept",
+    "layout": "Tafelopstelling",
+    "flowers": "Bloemen & achtergrond",
+    "lighting": "Verlichting",
+    "requestConcept": "Vraag dit concept aan",
+    "download": "Bewaar concept",
+    "disclaimer": "Deze demo gebruikt een lokale stylingplanner, geen live generatieve AI-service. Ontwerpen zijn illustratief; definitieve indeling en offerte worden persoonlijk bevestigd.",
+    "galleryTitle": "Details om te <em>onthouden.</em>",
+    "galleryText": "Een verzameling bloemconcepten, texturen en lichtideeën voor jouw eigen viering.",
+    "galleryNote": "Concept- en inspiratiebeelden; geen afgerond klantenportfolio.",
+    "founder": "Ontmoet de oprichter",
+    "founderTitle": "Oog voor detail. <em>Hart voor vieringen.</em>",
+    "founderText": "Maheer Events gelooft dat een viering onmiskenbaar bij jou moet passen. Geïnspireerd door familiefeesten, reizen, bloemen en de ingetogen schoonheid van Europese locaties, geeft onze oprichter elk ontwerp een persoonlijke touch.",
+    "founderCta": "Laten we kennismaken",
+    "processTitle": "Van eerste idee tot laatste detail.",
+    "processText": "Een persoonlijk en zorgvuldig proces voor een zorgeloze viering.",
+    "contactTitle": "Laten we iets <em>moois</em> creëren.",
+    "contactText": "Vertel ons over je datum, locatie en wensen. Samen ontdekken we hoe we die tot leven brengen.",
+    "name": "Jouw naam",
+    "email": "E-mail of telefoon",
+    "date": "Datum evenement",
+    "city": "Stad of locatie",
+    "message": "Jouw wensen",
+    "send": "Aanvraag voorbereiden",
+    "prepared": "Jouw aanvraag is klaar. Kopieer deze en stuur hem via Instagram.",
+    "copy": "Kopieer bericht",
+    "copied": "Gekopieerd!",
+    "instagram": "Open Instagram",
+    "privacy": "Er wordt niets automatisch verstuurd. Je aanvraag blijft in deze browser tot je ze kopieert of deelt.",
+    "close": "Sluiten",
+    "included": "Stylingmogelijkheden",
+    "packages": "Omvang van het ontwerp",
+    "packageText": "We stemmen de omvang en offerte af op je locatie, aantal gasten en wensen.",
+    "planEvent": "Plan deze viering",
+    "footer": "Persoonlijke styling voor bijzondere momenten.",
+    "lightbox": "Bekijk afbeelding",
+    "reference": "Conceptstudie",
+    "sample": "Voorbeeldontwerp",
+    "ready": "Concept gereed",
+    "error": "De preview kon niet worden opgebouwd. Probeer opnieuw.",
+    "choose": "Kies een evenement",
+    "hint": "Optionele details hebben voorrang op de beschrijving.",
+    "tour": "Start de rondleiding",
+    "tourStop": "Stop de rondleiding",
+    "evening": "Avondsfeer",
+    "savePhoto": "Foto opslaan",
+    "share": "Ontwerp delen",
+    "linkCopied": "Link gekopieerd",
+    "viewDesign": "Bekijk dit ontwerp in 3D",
+    "restyleHint": "Tik op de scène of op deze knoppen om een detail te wijzigen",
+    "backdrop": "Achtergrond",
+    "flowersShort": "Bloemen",
+    "tablesShort": "Tafels"
+  },
+  "events": [
+    {
+      "id": "wedding",
+      "name": "Bruiloften",
+      "desc": "Ceremoniebogen, elegante dinertafels en prachtige bloemen.",
+      "image": "/r/orangery.jpg",
+      "url": "/nl/bruiloft-decoratie-bloemen",
+      "features": [
+        "Ceremoniestyling",
+        "Receptie & tafels",
+        "Bloeminstallaties"
+      ]
+    },
+    {
+      "id": "engagement",
+      "name": "Verlovingen",
+      "desc": "Intieme settings voor een onvergetelijke vraag.",
+      "image": "/img/detail-arch.jpg",
+      "url": "/nl/verloving-decoratie",
+      "features": [
+        "Aanzoekachtergrond",
+        "Kaarslicht",
+        "Persoonlijke details"
+      ]
+    },
+    {
+      "id": "birthday",
+      "name": "Verjaardagen",
+      "desc": "Bijzondere verjaardagen met een verfijnde, persoonlijke touch.",
+      "image": "/r/wedding_table.jpg",
+      "url": "/nl/verjaardag-decoratie",
+      "features": [
+        "Opvallende achtergrond",
+        "Taart & tafeldecoratie",
+        "Sfeerverlichting"
+      ]
+    },
+    {
+      "id": "mehndi",
+      "name": "Mehndi & Nikah",
+      "desc": "Traditie, rijke kleuren en bloemcomposities.",
+      "image": "/r/floral_chandelier.webp",
+      "url": "/nl/mehndi-nikah-decoratie",
+      "features": [
+        "Podium & schommel",
+        "Bloemslingers & bloemen",
+        "Lantaarns & zitplaatsen"
+      ]
+    },
+    {
+      "id": "shower",
+      "name": "Baby- & bridalshowers",
+      "desc": "Zachte kleuren en doordachte details voor een nieuw begin.",
+      "image": "/img/detail-table.jpg",
+      "url": "/nl/baby-bridalshower-decoratie",
+      "features": [
+        "Bloemenachtergrond",
+        "Dessertstyling",
+        "Welkomstdecoratie"
+      ]
+    },
+    {
+      "id": "corporate",
+      "name": "Bedrijfsevents",
+      "desc": "Onderscheidende styling voor lanceringen, diners en bijeenkomsten.",
+      "image": "/r/floral_arch.webp",
+      "url": "/nl/bedrijfsevent-decoratie",
+      "features": [
+        "Merkinstallatie",
+        "Dinerstyling",
+        "Entree & fotoplek"
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "id": "romantic",
+      "name": "Romantisch",
+      "colors": [
+        "#E8C4C0",
+        "#F7F1E8",
+        "#C7B39C",
+        "#A9B5A0"
+      ],
+      "florals": "Tuinrozen, pioenrozen en zacht groen",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "royal",
+      "name": "Klassieke luxe",
+      "colors": [
+        "#6C423E",
+        "#F5EADF",
+        "#A68A6E",
+        "#C7B39C"
+      ],
+      "florals": "Orchideeën, rozen en opvallende bloemen",
+      "backdrop": "flowerwall",
+      "lights": "chandelier"
+    },
+    {
+      "id": "minimal",
+      "name": "Modern minimalistisch",
+      "colors": [
+        "#FBFAF7",
+        "#C7B39C",
+        "#A68A6E",
+        "#B7C2A6"
+      ],
+      "florals": "Calla’s, witte orchideeën en sculpturale stelen",
+      "backdrop": "drape",
+      "lights": "candles"
+    },
+    {
+      "id": "garden",
+      "name": "Botanische tuin",
+      "colors": [
+        "#B7C2A6",
+        "#F5EADF",
+        "#E8C4C0",
+        "#A68A6E"
+      ],
+      "florals": "Hortensia’s, wilde bloemen en olijftakken",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "festive",
+      "name": "Feestelijke traditie",
+      "colors": [
+        "#E9A23B",
+        "#A83360",
+        "#2F6B4F",
+        "#C9A45C"
+      ],
+      "florals": "Afrikaantjes, rozen en jasmijnslingers",
+      "backdrop": "swing",
+      "lights": "lanterns"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne-elegantie",
+      "colors": [
+        "#E6D3B3",
+        "#F7F1E8",
+        "#C9A45C",
+        "#E8C4C0"
+      ],
+      "florals": "Ivoorkleurige rozen, trosrozen en eucalyptus",
+      "backdrop": "arch",
+      "lights": "fairy"
+    }
+  ],
+  "venues": [
+    {
+      "id": "ballroom",
+      "name": "Feestzaal"
+    },
+    {
+      "id": "garden",
+      "name": "Tuin"
+    },
+    {
+      "id": "home",
+      "name": "Woning"
+    },
+    {
+      "id": "hall",
+      "name": "Evenementenlocatie"
+    }
+  ],
+  "lighting": {
+    "fairy": "Warme lichtslingers en kaarsen",
+    "chandelier": "Opvallende kroonluchters en warm kaarslicht",
+    "candles": "Stompkaarsen en subtiel sfeerlicht",
+    "lanterns": "Hangende lantaarns en warme accenten"
+  },
+  "samples": [
+    "Een romantische tuinbruiloft voor 80 gasten in ivoor en blush, met lichtslingers.",
+    "Een luxe verjaardag voor 50 gasten in champagne en goud, met een bloemenboog.",
+    "Een feestelijke Mehndi voor 120 gasten met oranje bloemen en lantaarns."
+  ],
+  "colors": {
+    "#E8C4C0": "Blush",
+    "#F7F1E8": "Ivoor",
+    "#E6D3B3": "Champagne",
+    "#C9A45C": "Goud",
+    "#B7C2A6": "Saliegroen",
+    "#6C423E": "Marron",
+    "#C7B39C": "Zandsteen",
+    "#FBFAF7": "Wit",
+    "#2F6B4F": "Groen",
+    "#E3A9B4": "Roze",
+    "#C8B6D8": "Lavendel",
+    "#C87959": "Terracotta",
+    "#A9B5A0": "Zacht salie",
+    "#A68A6E": "Taupe",
+    "#F5EADF": "Crème",
+    "#E9A23B": "Afrikaantjesoranje",
+    "#A83360": "Magenta"
+  },
+  "lang": "nl"
+}

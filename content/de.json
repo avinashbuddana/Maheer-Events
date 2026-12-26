@@ -1,0 +1,321 @@
+{
+  "t": {
+    "meta": "Exklusives Blumendesign und Eventstyling in den Niederlanden und Deutschland.",
+    "skip": "Zum Inhalt springen",
+    "events": "Anlässe",
+    "gallery": "Inspiration",
+    "about": "Über uns",
+    "studio": "3D-Designstudio",
+    "contact": "Anfragen",
+    "menu": "Menü",
+    "region": "Niederlande & Deutschland",
+    "heroEyebrow": "Blumendesign & besondere Anlässe",
+    "heroTitle": "Eventstyling<br><em>mit Gefühl.</em>",
+    "heroText": "Hochzeitsfloristik, Blumeninstallationen und persönliche Feiern in den Niederlanden und Deutschland.",
+    "heroCta": "Euer Event planen",
+    "heroAi": "Event entwerfen",
+    "motionPause": "Animation pausieren",
+    "motionPlay": "Animation aktivieren",
+    "bloomLabel": "Das Blumenatelier",
+    "bloomHero": "3D-Atelier entdecken",
+    "bloomTitle": "Jede Blüte, <em>ein Ausdruck.</em>",
+    "bloomText": "Erlebt, wie sich eine skulpturale Rose in drei Dimensionen entfaltet. Entdeckt ihre Form und entwerft anschließend eure eigene florale Komposition im virtuellen Dekorstudio.",
+    "bloomCanvas": "Interaktive 3D-Blumenskulptur",
+    "bloomView": "Ziehen zum Erkunden · Pfeiltasten zum Drehen",
+    "bloomStill": "Blumenskulpturstudie",
+    "bloomReplay": "Blüte erneut abspielen",
+    "bloomLeft": "Nach links drehen",
+    "bloomRight": "Nach rechts drehen",
+    "bloomSlider": "Blütenentwicklung",
+    "bloomLoading": "3D-Skulptur wird geladen…",
+    "bloomFallback": "3D ist nicht verfügbar. Genießt stattdessen die Blumenstudie.",
+    "heroCaption": "Florales Konzeptbild",
+    "heroAlt": "Konzept einer Hochzeitstafel bei Kerzenlicht mit elfenbeinfarbenen und bordeauxroten Blumen in einem historischen Herrenhaus",
+    "florals": "Blumeninstallationen",
+    "tables": "Tischgestaltung",
+    "light": "Stimmungsvolle Beleuchtung",
+    "servicesTitle": "Eine Feier so <em>einzigartig</em> wie ihr.",
+    "servicesText": "Vom ersten Willkommen bis zur letzten Kerze gestalten wir jeden Anlass mit einem durchdachten Konzept.",
+    "discover": "Styling entdecken",
+    "studioLabel": "Virtueller Dekorplaner",
+    "studioTitle": "Erträumt. <em>Gesehen.</em> Euer Design.",
+    "studioText": "Entdeckt Farben, Blumendetails und einen virtuellen Raum vor der ersten Beratung. Erstellt in Minuten ein Konzept und teilt es mit Maheer.",
+    "demo": "Interaktive Konzeptdemo · lokale Generierung",
+    "brief": "Beschreibt eure Feier",
+    "placeholder": "Z. B. Eine romantische Gartenhochzeit für 80 Gäste in Elfenbein und Rosé mit Lichterketten.",
+    "example": "Beispiel ausprobieren",
+    "eventType": "Art des Anlasses",
+    "venue": "Art der Location",
+    "guests": "Gäste",
+    "style": "Designstil",
+    "palette": "Farbpalette",
+    "auto": "Aus eurem Text",
+    "generate": "Mein Konzept erstellen",
+    "generating": "Konzept wird erstellt…",
+    "preview": "Virtueller Raum",
+    "previewNote": "Konzeptvorschau · nicht maßstabsgetreu",
+    "drag": "Ziehen zum Drehen · Tippen zum Umgestalten · Pfeiltasten möglich",
+    "rotate": "Automatisch drehen",
+    "camera": "Ansicht wechseln",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "fallback": "3D ist auf diesem Gerät nicht verfügbar. Euer Stylingkonzept steht weiter unten.",
+    "fallbackPhoto": "Referenzkonzept, keine generierte Visualisierung",
+    "concept": "Euer Stylingkonzept",
+    "layout": "Tischanordnung",
+    "flowers": "Blumen & Hintergrund",
+    "lighting": "Beleuchtung",
+    "requestConcept": "Dieses Konzept anfragen",
+    "download": "Konzept speichern",
+    "disclaimer": "Diese Demo nutzt einen lokalen Stylingplaner, keinen Live-KI-Generator. Die Entwürfe sind illustrativ; Endplanung und Angebot werden persönlich abgestimmt.",
+    "galleryTitle": "Details, die in <em>Erinnerung</em> bleiben.",
+    "galleryText": "Eine Sammlung von Blumenstudien, Texturen und Lichtideen für eure eigene Feier.",
+    "galleryNote": "Konzept- und Inspirationsbilder; kein abgeschlossenes Kundenportfolio.",
+    "founder": "Die Gründerin kennenlernen",
+    "founderTitle": "Ein Auge fürs Detail. <em>Ein Herz für Feiern.</em>",
+    "founderText": "Maheer Events glaubt, dass eine Feier unverkennbar zu euch passen sollte. Inspiriert von Familienfesten, Reisen, Blumen und der leisen Schönheit europäischer Orte gestaltet unsere Gründerin jedes Konzept persönlich.",
+    "founderCta": "Lasst uns kennenlernen",
+    "processTitle": "Von der ersten Idee bis zum letzten Detail.",
+    "processText": "Ein persönlicher, durchdachter Ablauf für eine entspannte Feier.",
+    "contactTitle": "Lasst uns etwas <em>Schönes</em> erschaffen.",
+    "contactText": "Erzählt uns von Datum, Location und Vision. Gemeinsam finden wir heraus, wie wir sie verwirklichen.",
+    "name": "Euer Name",
+    "email": "E-Mail oder Telefon",
+    "date": "Datum der Feier",
+    "city": "Stadt oder Location",
+    "message": "Eure Vision",
+    "send": "Anfrage vorbereiten",
+    "prepared": "Eure Anfrage ist fertig. Kopiert sie und sendet sie über Instagram.",
+    "copy": "Nachricht kopieren",
+    "copied": "Kopiert!",
+    "instagram": "Instagram öffnen",
+    "privacy": "Nichts wird automatisch versendet. Eure Anfrage bleibt im Browser, bis ihr sie kopiert oder teilt.",
+    "close": "Schließen",
+    "included": "Stylingmöglichkeiten",
+    "packages": "Designumfang",
+    "packageText": "Wir stimmen Umfang und Angebot auf Location, Gästezahl und Vision ab.",
+    "planEvent": "Diese Feier planen",
+    "footer": "Persönliches Styling für außergewöhnliche Momente.",
+    "lightbox": "Bild ansehen",
+    "reference": "Konzeptstudie",
+    "sample": "Beispielentwurf",
+    "ready": "Konzept fertig",
+    "error": "Die Vorschau konnte nicht erstellt werden. Bitte erneut versuchen.",
+    "choose": "Anlass auswählen",
+    "hint": "Optionale Angaben haben Vorrang vor dem Text.",
+    "tour": "Rundgang starten",
+    "tourStop": "Rundgang beenden",
+    "evening": "Abendstimmung",
+    "savePhoto": "Foto speichern",
+    "share": "Design teilen",
+    "linkCopied": "Link kopiert",
+    "viewDesign": "Dieses Design in 3D ansehen",
+    "restyleHint": "Tippt auf die Szene oder diese Schaltflächen, um Details zu ändern",
+    "backdrop": "Kulisse",
+    "flowersShort": "Blumen",
+    "tablesShort": "Tische"
+  },
+  "events": [
+    {
+      "id": "wedding",
+      "name": "Hochzeiten",
+      "desc": "Traubögen, elegante Festtafeln und atemberaubende Blumen.",
+      "image": "/r/orangery.jpg",
+      "url": "/de/hochzeitsfloristik-dekoration",
+      "features": [
+        "Trauungsgestaltung",
+        "Empfang & Tafeln",
+        "Blumeninstallationen"
+      ]
+    },
+    {
+      "id": "engagement",
+      "name": "Verlobungen",
+      "desc": "Intime Kulissen für die wichtigste Frage.",
+      "image": "/img/detail-arch.jpg",
+      "url": "/de/verlobungsdekoration",
+      "features": [
+        "Antragskulisse",
+        "Kerzenlicht",
+        "Persönliche Details"
+      ]
+    },
+    {
+      "id": "birthday",
+      "name": "Geburtstage",
+      "desc": "Besondere Geburtstage mit einer eleganten, persönlichen Note.",
+      "image": "/r/wedding_table.jpg",
+      "url": "/de/geburtstagsdekoration",
+      "features": [
+        "Statement-Kulisse",
+        "Torten- & Tischgestaltung",
+        "Stimmungslicht"
+      ]
+    },
+    {
+      "id": "mehndi",
+      "name": "Mehndi & Nikah",
+      "desc": "Tradition, reiche Farben und Blumenkompositionen.",
+      "image": "/r/floral_chandelier.webp",
+      "url": "/de/mehndi-nikah-dekoration",
+      "features": [
+        "Bühne & Schaukel",
+        "Girlanden & Blumen",
+        "Laternen & Sitzbereiche"
+      ]
+    },
+    {
+      "id": "shower",
+      "name": "Baby- & Bridal-Shower",
+      "desc": "Sanfte Farben und liebevolle Details für einen Neuanfang.",
+      "image": "/img/detail-table.jpg",
+      "url": "/de/baby-bridal-shower-dekoration",
+      "features": [
+        "Blumenkulisse",
+        "Dessertgestaltung",
+        "Willkommensdetails"
+      ]
+    },
+    {
+      "id": "corporate",
+      "name": "Firmenevents",
+      "desc": "Unverwechselbares Styling für Launches, Dinner und Events.",
+      "image": "/r/floral_arch.webp",
+      "url": "/de/firmenevent-dekoration",
+      "features": [
+        "Markeninstallation",
+        "Dinner-Styling",
+        "Eingang & Fotobereich"
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "id": "romantic",
+      "name": "Romantisch",
+      "colors": [
+        "#E8C4C0",
+        "#F7F1E8",
+        "#C7B39C",
+        "#A9B5A0"
+      ],
+      "florals": "Gartenrosen, Pfingstrosen und sanftes Grün",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "royal",
+      "name": "Klassischer Luxus",
+      "colors": [
+        "#6C423E",
+        "#F5EADF",
+        "#A68A6E",
+        "#C7B39C"
+      ],
+      "florals": "Orchideen, Rosen und üppige Blumen",
+      "backdrop": "flowerwall",
+      "lights": "chandelier"
+    },
+    {
+      "id": "minimal",
+      "name": "Modern minimalistisch",
+      "colors": [
+        "#FBFAF7",
+        "#C7B39C",
+        "#A68A6E",
+        "#B7C2A6"
+      ],
+      "florals": "Callas, weiße Orchideen und skulpturale Stiele",
+      "backdrop": "drape",
+      "lights": "candles"
+    },
+    {
+      "id": "garden",
+      "name": "Botanischer Garten",
+      "colors": [
+        "#B7C2A6",
+        "#F5EADF",
+        "#E8C4C0",
+        "#A68A6E"
+      ],
+      "florals": "Hortensien, Wildblumen und Olivenzweige",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "festive",
+      "name": "Festliche Tradition",
+      "colors": [
+        "#E9A23B",
+        "#A83360",
+        "#2F6B4F",
+        "#C9A45C"
+      ],
+      "florals": "Tagetes, Rosen und Jasmingirlanden",
+      "backdrop": "swing",
+      "lights": "lanterns"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagner-Eleganz",
+      "colors": [
+        "#E6D3B3",
+        "#F7F1E8",
+        "#C9A45C",
+        "#E8C4C0"
+      ],
+      "florals": "Elfenbeinrosen, Sprayrosen und Eukalyptus",
+      "backdrop": "arch",
+      "lights": "fairy"
+    }
+  ],
+  "venues": [
+    {
+      "id": "ballroom",
+      "name": "Festsaal"
+    },
+    {
+      "id": "garden",
+      "name": "Garten"
+    },
+    {
+      "id": "home",
+      "name": "Privathaus"
+    },
+    {
+      "id": "hall",
+      "name": "Eventhalle"
+    }
+  ],
+  "lighting": {
+    "fairy": "Warme Lichterketten und Kerzen",
+    "chandelier": "Kronleuchter und warmes Kerzenlicht",
+    "candles": "Stumpenkerzen und dezentes Umgebungslicht",
+    "lanterns": "Hängende Laternen und warme Akzente"
+  },
+  "samples": [
+    "Eine romantische Gartenhochzeit für 80 Gäste in Elfenbein und Rosé mit Lichterketten.",
+    "Ein luxuriöser Geburtstag für 50 Gäste in Champagner und Gold, mit Blumenbogen.",
+    "Ein festliches Mehndi für 120 Gäste mit Tagetes und Laternen."
+  ],
+  "colors": {
+    "#E8C4C0": "Rosé",
+    "#F7F1E8": "Elfenbein",
+    "#E6D3B3": "Champagner",
+    "#C9A45C": "Gold",
+    "#B7C2A6": "Salbeigrün",
+    "#6C423E": "Kastanienbraun",
+    "#C7B39C": "Sandstein",
+    "#FBFAF7": "Weiß",
+    "#2F6B4F": "Grün",
+    "#E3A9B4": "Rosa",
+    "#C8B6D8": "Lavendel",
+    "#C87959": "Terrakotta",
+    "#A9B5A0": "Zartes Salbei",
+    "#A68A6E": "Taupe",
+    "#F5EADF": "Creme",
+    "#E9A23B": "Tagetes-Orange",
+    "#A83360": "Magenta"
+  },
+  "lang": "de"
+}

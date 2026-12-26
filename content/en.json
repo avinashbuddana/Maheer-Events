@@ -1,0 +1,321 @@
+{
+  "t": {
+    "meta": "Luxury floral design and event styling in the Netherlands and Germany.",
+    "skip": "Skip to content",
+    "events": "Celebrations",
+    "gallery": "Inspiration",
+    "about": "Our story",
+    "studio": "3D design studio",
+    "contact": "Enquire",
+    "menu": "Menu",
+    "region": "The Netherlands & Germany",
+    "heroEyebrow": "Floral design & bespoke celebrations",
+    "heroTitle": "Event styling<br><em>with feeling.</em>",
+    "heroText": "Wedding flowers, floral installations and beautifully personal celebrations in the Netherlands and Germany.",
+    "heroCta": "Let’s plan your event",
+    "heroAi": "Design your event",
+    "motionPause": "Pause motion",
+    "motionPlay": "Enable motion",
+    "bloomLabel": "The floral atelier",
+    "bloomHero": "Explore the 3D atelier",
+    "bloomTitle": "Every bloom, <em>an expression.</em>",
+    "bloomText": "See a sculptural rose unfold in three dimensions. Explore the form, then imagine your own floral composition in our virtual décor studio.",
+    "bloomCanvas": "Interactive 3D floral sculpture",
+    "bloomView": "Drag to explore · arrow keys rotate",
+    "bloomStill": "Floral sculpture study",
+    "bloomReplay": "Replay bloom",
+    "bloomLeft": "Rotate left",
+    "bloomRight": "Rotate right",
+    "bloomSlider": "Bloom development",
+    "bloomLoading": "Preparing 3D sculpture…",
+    "bloomFallback": "3D is unavailable. Enjoy the floral study instead.",
+    "heroCaption": "Floral concept visual",
+    "heroAlt": "Concept of a candlelit wedding table with ivory and burgundy flowers in a historic stone manor",
+    "florals": "Floral installations",
+    "tables": "Tablescapes",
+    "light": "Atmospheric lighting",
+    "servicesTitle": "A celebration as <em>unique</em> as you.",
+    "servicesText": "From the first welcome to the final candle, we bring a considered design to every kind of occasion.",
+    "discover": "Discover styling",
+    "studioLabel": "Virtual décor planner",
+    "studioTitle": "Imagine it. <em>See it.</em> Make it yours.",
+    "studioText": "Explore colours, floral details and a virtual venue before your first consultation. Build a concept in minutes and share it with Maheer.",
+    "demo": "Interactive concept demo · local generation",
+    "brief": "Describe your celebration",
+    "placeholder": "e.g. A romantic garden wedding for 80 guests in ivory and blush, with fairy lights.",
+    "example": "Try a sample brief",
+    "eventType": "Event type",
+    "venue": "Venue style",
+    "guests": "Guests",
+    "style": "Design style",
+    "palette": "Colour palette",
+    "auto": "From your brief",
+    "generate": "Generate my concept",
+    "generating": "Creating concept…",
+    "preview": "Virtual venue",
+    "previewNote": "Concept preview · not to scale",
+    "drag": "Drag to rotate · tap to restyle · arrow keys also work",
+    "rotate": "Auto-rotate",
+    "camera": "Change view",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "fallback": "3D is unavailable on this device. Your styling concept is still ready below.",
+    "fallbackPhoto": "Reference concept, not a generated render",
+    "concept": "Your styling concept",
+    "layout": "Table layout",
+    "flowers": "Florals & backdrop",
+    "lighting": "Lighting",
+    "requestConcept": "Enquire about this concept",
+    "download": "Save concept",
+    "disclaimer": "This demo uses an on-device styling planner, not a live generative AI service. Designs are illustrative; final layouts and quotes are confirmed personally.",
+    "galleryTitle": "Details worth <em>remembering.</em>",
+    "galleryText": "A collection of floral studies, textures and lighting ideas to inspire your own celebration.",
+    "galleryNote": "Concept and inspiration imagery; not a completed client portfolio.",
+    "founder": "Meet the founder",
+    "founderTitle": "An eye for detail. <em>A heart for celebrations.</em>",
+    "founderText": "Maheer Events is built on the belief that a celebration should feel unmistakably yours. Inspired by family occasions, travel, flowers and the quiet beauty of European spaces, our founder brings a personal touch to every composition.",
+    "founderCta": "Let us meet",
+    "processTitle": "From first idea to final detail.",
+    "processText": "A personal, considered process for a celebration that feels effortless.",
+    "contactTitle": "Let’s create something <em>beautiful.</em>",
+    "contactText": "Tell us about your date, venue and vision. We’ll explore how to bring it to life together.",
+    "name": "Your name",
+    "email": "Email or phone",
+    "date": "Event date",
+    "city": "City or venue",
+    "message": "Your vision",
+    "send": "Prepare enquiry",
+    "prepared": "Your enquiry is ready. Copy it and send it via Instagram.",
+    "copy": "Copy message",
+    "copied": "Copied!",
+    "instagram": "Open Instagram",
+    "privacy": "Nothing is sent automatically. Your enquiry stays in this browser until you copy or share it.",
+    "close": "Close",
+    "included": "Styling possibilities",
+    "packages": "Design scope",
+    "packageText": "We tailor the scope and quote to your venue, guest count and vision.",
+    "planEvent": "Plan this celebration",
+    "footer": "Personal styling for extraordinary moments.",
+    "lightbox": "View image",
+    "reference": "Concept study",
+    "sample": "Sample design",
+    "ready": "Concept ready",
+    "error": "We could not build the preview. Try again.",
+    "choose": "Choose an event",
+    "hint": "Optional details override the prompt.",
+    "tour": "Take the tour",
+    "tourStop": "Stop the tour",
+    "evening": "Evening mode",
+    "savePhoto": "Save photo",
+    "share": "Share design",
+    "linkCopied": "Link copied",
+    "viewDesign": "View this design in 3D",
+    "restyleHint": "Tap the scene or these buttons to change a detail",
+    "backdrop": "Backdrop",
+    "flowersShort": "Flowers",
+    "tablesShort": "Tables"
+  },
+  "events": [
+    {
+      "id": "wedding",
+      "name": "Weddings",
+      "desc": "Ceremony arches, elegant reception tables and breathtaking florals.",
+      "image": "/r/orangery.jpg",
+      "url": "/en/wedding-floral-design",
+      "features": [
+        "Ceremony styling",
+        "Reception & tables",
+        "Floral installations"
+      ]
+    },
+    {
+      "id": "engagement",
+      "name": "Engagements",
+      "desc": "Intimate settings for a once-in-a-lifetime question.",
+      "image": "/img/detail-arch.jpg",
+      "url": "/en/engagement-decoration",
+      "features": [
+        "Proposal backdrop",
+        "Candlelight",
+        "Personal details"
+      ]
+    },
+    {
+      "id": "birthday",
+      "name": "Birthdays",
+      "desc": "Milestone celebrations with a refined, personal touch.",
+      "image": "/r/wedding_table.jpg",
+      "url": "/en/birthday-event-styling",
+      "features": [
+        "Statement backdrop",
+        "Cake & table styling",
+        "Atmospheric lighting"
+      ]
+    },
+    {
+      "id": "mehndi",
+      "name": "Mehndi & Nikah",
+      "desc": "Tradition, rich colour and floral compositions.",
+      "image": "/r/floral_chandelier.webp",
+      "url": "/en/mehndi-nikah-decoration",
+      "features": [
+        "Stage & swing",
+        "Garlands & florals",
+        "Lanterns & seating"
+      ]
+    },
+    {
+      "id": "shower",
+      "name": "Baby & bridal showers",
+      "desc": "Soft palettes and thoughtful details for new beginnings.",
+      "image": "/img/detail-table.jpg",
+      "url": "/en/baby-bridal-shower-styling",
+      "features": [
+        "Floral backdrop",
+        "Dessert styling",
+        "Welcome details"
+      ]
+    },
+    {
+      "id": "corporate",
+      "name": "Brand events",
+      "desc": "Distinctive styling for launches, dinners and gatherings.",
+      "image": "/r/floral_arch.webp",
+      "url": "/en/corporate-event-styling",
+      "features": [
+        "Branded installation",
+        "Dinner styling",
+        "Entrance & photo area"
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "id": "romantic",
+      "name": "Romantic",
+      "colors": [
+        "#E8C4C0",
+        "#F7F1E8",
+        "#C7B39C",
+        "#A9B5A0"
+      ],
+      "florals": "Garden roses, peonies and soft greenery",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "royal",
+      "name": "Heritage luxury",
+      "colors": [
+        "#6C423E",
+        "#F5EADF",
+        "#A68A6E",
+        "#C7B39C"
+      ],
+      "florals": "Orchids, roses and statement florals",
+      "backdrop": "flowerwall",
+      "lights": "chandelier"
+    },
+    {
+      "id": "minimal",
+      "name": "Modern minimal",
+      "colors": [
+        "#FBFAF7",
+        "#C7B39C",
+        "#A68A6E",
+        "#B7C2A6"
+      ],
+      "florals": "Calla lilies, white orchids and sculptural stems",
+      "backdrop": "drape",
+      "lights": "candles"
+    },
+    {
+      "id": "garden",
+      "name": "Botanical garden",
+      "colors": [
+        "#B7C2A6",
+        "#F5EADF",
+        "#E8C4C0",
+        "#A68A6E"
+      ],
+      "florals": "Hydrangeas, wildflowers and olive branches",
+      "backdrop": "arch",
+      "lights": "fairy"
+    },
+    {
+      "id": "festive",
+      "name": "Festive tradition",
+      "colors": [
+        "#E9A23B",
+        "#A83360",
+        "#2F6B4F",
+        "#C9A45C"
+      ],
+      "florals": "Marigolds, roses and jasmine garlands",
+      "backdrop": "swing",
+      "lights": "lanterns"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne elegance",
+      "colors": [
+        "#E6D3B3",
+        "#F7F1E8",
+        "#C9A45C",
+        "#E8C4C0"
+      ],
+      "florals": "Ivory roses, spray roses and eucalyptus",
+      "backdrop": "arch",
+      "lights": "fairy"
+    }
+  ],
+  "venues": [
+    {
+      "id": "ballroom",
+      "name": "Ballroom"
+    },
+    {
+      "id": "garden",
+      "name": "Garden"
+    },
+    {
+      "id": "home",
+      "name": "Private home"
+    },
+    {
+      "id": "hall",
+      "name": "Event hall"
+    }
+  ],
+  "lighting": {
+    "fairy": "Warm fairy lights and candles",
+    "chandelier": "Statement chandeliers and warm candlelight",
+    "candles": "Pillar candles and subtle ambient light",
+    "lanterns": "Hanging lanterns and warm accents"
+  },
+  "samples": [
+    "A romantic garden wedding for 80 guests in ivory and blush, with fairy lights.",
+    "A luxury birthday for 50 guests in champagne and gold, with a floral arch.",
+    "A festive Mehndi for 120 guests with marigolds and lanterns."
+  ],
+  "colors": {
+    "#E8C4C0": "Blush",
+    "#F7F1E8": "Ivory",
+    "#E6D3B3": "Champagne",
+    "#C9A45C": "Gold",
+    "#B7C2A6": "Sage",
+    "#6C423E": "Maroon",
+    "#C7B39C": "Sandstone",
+    "#FBFAF7": "White",
+    "#2F6B4F": "Green",
+    "#E3A9B4": "Pink",
+    "#C8B6D8": "Lavender",
+    "#C87959": "Terracotta",
+    "#A9B5A0": "Soft sage",
+    "#A68A6E": "Taupe",
+    "#F5EADF": "Cream",
+    "#E9A23B": "Marigold",
+    "#A83360": "Magenta"
+  },
+  "lang": "en"
+}
