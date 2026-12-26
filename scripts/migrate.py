@@ -21,7 +21,7 @@ def jsx(el):
  if el.tag=='header':return '<Header locale={locale} event={event} />'
  if el.tag=='section' and el.get('id')=='contact':
   left=el.xpath('.//div[contains(@class,"contact-grid")]/div')[0]
-  left.append(html.fragment_fromstring('<div class="contact-direct"><a href="tel:+491631759541">+49 163 1759541</a><a href="mailto:komal@maheerevents.com">komal@maheerevents.com</a></div>'))
+  left.append(html.fragment_fromstring('<div class="contact-direct"><a href="tel:+491631759541">+49 163 1759541</a><a href="mailto:info@maheerevents.com">info@maheerevents.com</a></div>'))
  if el.tag=='section' and el.get('class')=='contact-section': pass
  attrs=[]
  mapped={'class':'className','for':'htmlFor','hreflang':'hrefLang','tabindex':'tabIndex','autocomplete':'autoComplete','maxlength':'maxLength','readonly':'readOnly','fetchpriority':'fetchPriority','srcset':'srcSet'}

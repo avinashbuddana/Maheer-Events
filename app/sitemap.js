@@ -4,6 +4,7 @@ export default function sitemap() {
   if (!base || process.env.SITE_NOINDEX === "true") return [];
   return Object.values(routes).map((p) => ({
     url: base + p.path,
+    images: [base + p.image],
     alternates: {
       languages: {
         ...Object.fromEntries(

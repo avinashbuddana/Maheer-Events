@@ -5,7 +5,16 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
 };
-export const metadata = { icons: { icon: "/img/logo-symbol-maroon.svg" } };
+export const metadata = {
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  manifest: "/site.webmanifest",
+};
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }

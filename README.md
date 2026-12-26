@@ -12,7 +12,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Visit http://localhost:3000. The example uses `https://maheerevents.com` as a proposed canonical origin based on the provided email domain. Verify the actual domain before using it in production. For development/staging, set `SITE_NOINDEX=true` or leave `SITE_URL` blank. The contact form will display a localized failure until real SMTP is configured; it never reports success for an unconfigured backend.
+Visit http://localhost:3000. The canonical origin defaults to `https://maheerevents.com` (`lib/site.js`); set `SITE_URL` only to override it. For staging, set `SITE_NOINDEX=true`. The contact form will display a localized failure until real SMTP is configured; it never reports success for an unconfigured backend.
 
 For a production build:
 
@@ -58,7 +58,7 @@ SMTP_PASS=your-smtp-password-or-app-password
 SMTP_FROM=Maheer Events <verified-sender@example.com>
 ```
 
-Use the actual authorized sender from your SMTP provider. For implicit TLS use port 465 and SMTP_SECURE=true. Port 587 uses required STARTTLS. The recipient is **fixed server-side** to `komal@maheerevents.com`. The validated visitor email is used as Reply-To so Komal can respond directly. Phone: +49 163 1759541, linked in the contact section and footer.
+Use the actual authorized sender from your SMTP provider. For implicit TLS use port 465 and SMTP_SECURE=true. Port 587 uses required STARTTLS. The recipient is **fixed server-side** to `info@maheerevents.com`. The validated visitor email is used as Reply-To so Komal can respond directly. Phone: +49 163 1759541, linked in the contact section and footer.
 
 Form fields: name, email, optional phone, event type, date, guest count, venue, estimated budget, message and privacy acknowledgement. The virtual styling tool and service scope dialogs can prefill the form. The endpoint validates payload size, type, dates, guests and email; blocks cross-origin browser requests, includes a honeypot, applies a bounded per-instance rate limit and requires encrypted SMTP. It sends only after an actual submit, displays localized success/error messages, and does not save enquiry contents in an application database. No credentials are exposed to the client; no personal enquiry details are written to application logs.
 
@@ -73,7 +73,7 @@ SMTP acknowledgement means the provider accepted the message, not guaranteed del
 - 3D engine loaded only when required. The existing virtual studio is a local rule-based concept planner, not a live AI model; disclosure and fallback retained.
 - FAQs, visible direct contact methods, service-specific enquiry CTAs, privacy and legal page links, and security response headers.
 
-Without a confirmed SITE_URL, marketing pages are noindex and sitemap is empty. Legal drafts remain noindex until details are completed. Search engine rankings cannot be guaranteed. After launch, verify the site in Google Search Console and Bing Webmaster Tools, submit the sitemap, inspect the localized pages and measure Core Web Vitals on the live host.
+With `SITE_NOINDEX=true`, marketing pages are noindex and the sitemap is empty. Legal drafts remain noindex until details are completed. Search engine rankings cannot be guaranteed. After launch, verify the site in Google Search Console and Bing Webmaster Tools, submit the sitemap, inspect the localized pages and measure Core Web Vitals on the live host.
 
 ## Deployment options
 

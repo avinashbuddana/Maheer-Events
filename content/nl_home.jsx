@@ -586,8 +586,8 @@ export default function Page_nl_home() {
               <p className={"region"}>{"Nederland & Duitsland"}</p>
               <div className={"contact-direct"}>
                 <a href={"tel:+491631759541"}>{"+49 163 1759541"}</a>
-                <a href={"mailto:komal@maheerevents.com"}>
-                  {"komal@maheerevents.com"}
+                <a href={"mailto:info@maheerevents.com"}>
+                  {"info@maheerevents.com"}
                 </a>
               </div>
             </div>

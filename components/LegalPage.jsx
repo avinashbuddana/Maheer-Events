@@ -10,7 +10,7 @@ export const legalCopy = {
       sections: [
         [
           "Who is responsible?",
-          "Maheer Events is the website operator. Contact: komal@maheerevents.com. Full registered business information must be confirmed before public launch.",
+          "Maheer Events is the website operator. Contact: info@maheerevents.com. Full registered business information must be confirmed before public launch.",
         ],
         [
           "What information is collected?",
@@ -58,7 +58,7 @@ export const legalCopy = {
       sections: [
         [
           "Wer ist verantwortlich?",
-          "Maheer Events betreibt diese Website. Kontakt: komal@maheerevents.com. Die vollständigen Unternehmensangaben müssen vor Veröffentlichung bestätigt werden.",
+          "Maheer Events betreibt diese Website. Kontakt: info@maheerevents.com. Die vollständigen Unternehmensangaben müssen vor Veröffentlichung bestätigt werden.",
         ],
         [
           "Welche Daten werden erfasst?",
@@ -106,7 +106,7 @@ export const legalCopy = {
       sections: [
         [
           "Wie is verantwoordelijk?",
-          "Maheer Events beheert deze website. Contact: komal@maheerevents.com. De volledige geregistreerde bedrijfsgegevens moeten vóór publicatie worden bevestigd.",
+          "Maheer Events beheert deze website. Contact: info@maheerevents.com. De volledige geregistreerde bedrijfsgegevens moeten vóór publicatie worden bevestigd.",
         ],
         [
           "Welke gegevens worden verzameld?",

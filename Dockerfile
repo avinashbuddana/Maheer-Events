@@ -3,7 +3,7 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm ci
 COPY . .
-# Configure confirmed canonical origin at build time; leave blank for noindex previews.
+# SITE_URL defaults to https://maheerevents.com; set SITE_NOINDEX=true for previews.
 ARG SITE_URL
 ARG SITE_NOINDEX=false
 ENV SITE_URL=${SITE_URL} SITE_NOINDEX=${SITE_NOINDEX} NEXT_TELEMETRY_DISABLED=1

@@ -24,7 +24,7 @@ try{
  const payload={name:'Integration Test',email:'visitor@example.com',type:'wedding',locale:'de',message:'Test-only SMTP delivery',consent:'yes',guests:'80',venue:'Berlin'}
  const response=await fetch(base+'/api/contact',{method:'POST',headers:{'Content-Type':'application/json',Origin:base},body:JSON.stringify(payload)})
  assert.equal(response.status,200,await response.text())
- assert.deepEqual(received.to,['komal@maheerevents.com'])
+ assert.deepEqual(received.to,['info@maheerevents.com'])
  assert.match(received.body,/Reply-To: visitor@example.com/i)
  assert.match(received.body,/Test-only SMTP delivery/)
  const invalid=await fetch(base+'/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,email:'invalid'})})

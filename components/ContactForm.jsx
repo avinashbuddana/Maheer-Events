@@ -179,7 +179,7 @@ export default function ContactForm({ locale }) {
       )}
       <p className="privacy">
         {c.fallback}{" "}
-        <a href="mailto:komal@maheerevents.com">komal@maheerevents.com</a>.
+        <a href="mailto:info@maheerevents.com">info@maheerevents.com</a>.
       </p>
     </form>
   );
