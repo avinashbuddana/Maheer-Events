@@ -1,4 +1,3 @@
-import "../../components/hero/hero.css";
 import { notFound } from "next/navigation";
 import { locales, validLocale } from "../../lib/site.js";
 export const viewport = {

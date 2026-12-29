@@ -1,4 +1,3 @@
-import HeroSection from "../components/hero/HeroSection";
 import { Header, Footer, HomeFAQ } from "../components/Shell.jsx";
 import Studio from "../components/Studio.jsx";
 import ContactForm from "../components/ContactForm.jsx";
@@ -13,7 +12,85 @@ export default function Page_nl_home() {
       <Header locale={locale} event={event} />
       <main id={"main"}>
         {"\n"}
-        <HeroSection locale="nl" />
+        <section className={"hero hero-editorial"}>
+          <figure className={"hero-media"}>
+            <picture>
+              <source
+                media={"(max-width:600px)"}
+                srcSet={"/img/hero-mobile.webp"}
+              />
+              <source srcSet={"/img/hero-editorial.webp"} type={"image/webp"} />
+              <img
+                className={"hero-photo"}
+                src={"/img/hero-editorial.jpg"}
+                alt={
+                  "Concept van een bruiloftstafel bij kaarslicht met ivoorkleurige en bordeauxrode bloemen in een historisch landhuis"
+                }
+                fetchPriority={"high"}
+                width={"1672"}
+                height={"941"}
+              />
+            </picture>
+            <figcaption>{"Floraal conceptbeeld"}</figcaption>
+          </figure>
+          <div className={"hero-depth"} aria-hidden={"true"}>
+            <div className={"hero-petal-layer hero-petal-one"}>
+              <img src={"/r/petal1.webp"} alt={""} />
+            </div>
+            <div className={"hero-petal-layer hero-petal-two"}>
+              <img src={"/r/petal2.webp"} alt={""} />
+            </div>
+            <div className={"hero-petal-layer hero-petal-three"}>
+              <img src={"/r/petal0.webp"} alt={""} />
+            </div>
+          </div>
+          <div className={"hero-scrim"}></div>
+          <div className={"hero-copy"}>
+            <div className={"hero-inner"}>
+              <p className={"eyebrow"}>
+                {"Bloemendesign & bijzondere vieringen"}
+              </p>
+              <h1>
+                {"Eventstyling"}
+                <br />
+                <em>{"met gevoel."}</em>
+              </h1>
+              <p className={"hero-desc"}>
+                {
+                  "Bruiloftsbloemen, bloeminstallaties en persoonlijke vieringen in Nederland en Duitsland."
+                }
+              </p>
+              <div className={"hero-actions"}>
+                <a className={"button"} href={"#contact"}>
+                  {"Plan jouw evenement "}
+                  <span aria-hidden={"true"}>{"→"}</span>
+                </a>
+                <a className={"textlink"} href={"#events"}>
+                  {"Ontdek de styling "}
+                  <span aria-hidden={"true"}>{"↓"}</span>
+                </a>
+              </div>
+            </div>
+            <div className={"hero-base"}>
+              <span>{"Nederland & Duitsland"}</span>
+              <a href={"#studio"}>
+                {"Ontdek het 3D-atelier "}
+                <span aria-hidden={"true"}>{"→"}</span>
+              </a>
+              <button
+                type={"button"}
+                className={"motion-toggle"}
+                id={"motionToggle"}
+                aria-pressed={"false"}
+              >
+                <span className={"motion-symbol"} aria-hidden={"true"}>
+                  {"Ⅱ"}
+                </span>{" "}
+                <span id={"motionLabel"}>{"Animatie pauzeren"}</span>
+              </button>
+            </div>
+          </div>
+        </section>
         {"\n"}
         <div className={"experience-line"}>
           <a href={"/nl/bruiloft-decoratie-bloemen"}>{"Bruiloften"}</a>

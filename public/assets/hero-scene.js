@@ -11,7 +11,7 @@ window.createMaheerHeroScene = function createMaheerHeroScene(canvas, options) {
   const scene = new T.Scene();
   const camera = new T.PerspectiveCamera(38, 1, .1, 60);
   camera.position.set(2.3, 1.6, 6.8);
-  camera.lookAt(0, .05, 0);
+  camera.lookAt(0, -.36, 0);
   scene.add(new T.HemisphereLight(0xffebd9, 0x946d82, 1.1));
   function light(color, intensity, x, y, z) {
     const l = new T.DirectionalLight(color, intensity);
@@ -175,7 +175,10 @@ window.createMaheerHeroScene = function createMaheerHeroScene(canvas, options) {
   function resize() {
     if (disposed) return;
     const w=Math.max(1,canvas.clientWidth), h=Math.max(1,canvas.clientHeight);
-    renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();
+    renderer.setSize(w,h,false); camera.aspect=w/h;
+    // Narrow canvases widen the view so the podium is never cropped at the sides.
+    camera.fov=2*Math.atan(Math.tan(19*Math.PI/180)/Math.min(1,w/h))*180/Math.PI;
+    camera.updateProjectionMatrix();
     if (!active) renderer.render(scene,camera);
   }
   function draw(now) {

@@ -149,7 +149,8 @@
   width: 100%;
   height: 100%;
 }
-.hero-canvas-interaction { cursor: grab; touch-action: pan-y; }
+/* Leave a strip below the scene for the caption and drag hint. */
+.hero-canvas-interaction { cursor: grab; touch-action: pan-y; height: calc(100% - 30px); }
 .hero-live-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; }
 .hero-canvas-interaction:active { cursor: grabbing; }
 .hero-canvas-interaction:focus-visible, .premium-hero a:focus-visible, .hero-switcher button:focus-visible {
@@ -199,15 +200,34 @@ body:has(.premium-hero) .header .button { border-radius: 999px; }
 @media (max-width: 767px) {
   body:has(.premium-hero) .nav-shell { height: 62px; }
   .premium-hero { align-items: flex-start; min-height: 0; }
-  .premium-hero-inner { grid-template-columns: 1fr; padding: 18px 22px 20px; gap: 8px; transform: none; }
-  .premium-eyebrow { margin-bottom: 17px; font-size: 10px; }
-  .hero-switcher { margin-bottom: 22px; }
-  .premium-headline { font-size: clamp(52px, 12vw, 78px); max-width: 560px; text-wrap: initial; }
+  .premium-hero-inner { grid-template-columns: 1fr; padding: 18px 22px 20px; gap: 0; transform: none; }
+  .premium-eyebrow { margin-bottom: 14px; font-size: 10px; letter-spacing: .12em; }
+  /* Copy joins the grid so the scene can sit above the trust list. */
+  .premium-hero-copy { display: contents; }
+  .premium-trust { order: 1; }
+  .hero-switcher { display: flex; margin-bottom: 20px; }
+  .hero-switcher button { flex: 1 1 auto; padding-inline: 4px; }
+  .premium-headline { font-size: clamp(44px, 13vw, 78px); max-width: 560px; text-wrap: initial; }
   .premium-description { margin-top: 16px; min-height: 0; font-size: 17px; }
   .premium-actions { margin-top: 20px; gap: 10px; }
   .premium-primary, .premium-secondary { min-height: 48px; padding: 12px 17px; font-size: 14px; gap: 9px; }
-  .premium-trust { margin-top: 20px; padding-top: 13px; gap: 5px 13px; font-size: 12px; }
-  .premium-scene { height: clamp(290px, 78vw, 470px); }
+  .premium-trust { margin-top: 12px; padding-top: 13px; gap: 5px 13px; font-size: 12px; }
+  .premium-scene { height: clamp(290px, 78vw, 470px); margin-top: 10px; }
+}
+@media (max-width: 900px), (pointer: coarse) {
+  .hero-switcher button, .scene-pause { min-height: 44px; }
+}
+/* Phones held sideways */
+@media (min-width: 768px) and (max-height: 500px) {
+  .premium-hero-inner { padding-block: 14px 18px; transform: none; }
+  .premium-eyebrow { margin-bottom: 10px; }
+  .hero-switcher { margin-bottom: 12px; }
+  .premium-headline { font-size: 40px; }
+  .premium-description { margin-top: 10px; min-height: 0; font-size: 15px; line-height: 1.4; }
+  .premium-actions { margin-top: 14px; gap: 10px; }
+  .premium-primary, .premium-secondary { min-height: 44px; padding: 10px 16px; font-size: 14px; gap: 9px; }
+  .premium-trust { margin-top: 14px; padding-top: 10px; gap: 5px 13px; font-size: 12px; }
+  .premium-scene { height: max(260px, calc(100svh - 90px)); }
 }
 @media (prefers-reduced-motion: reduce) {
   .premium-hero *, .premium-hero *::before, .premium-hero *::after {
