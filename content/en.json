@@ -120,7 +120,7 @@
       "id": "wedding",
       "name": "Weddings",
       "desc": "Ceremony arches, elegant reception tables and breathtaking florals.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "url": "/en/wedding-floral-design",
       "features": [
         "Ceremony styling",
@@ -154,10 +154,10 @@
     },
     {
       "id": "mehndi",
-      "name": "Mehndi & Nikah",
+      "name": "Henna night & ceremony",
       "desc": "Tradition, rich colour and floral compositions.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "url": "/en/mehndi-nikah-decoration",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "url": "/en/henna-night-ceremony-decoration",
       "features": [
         "Stage & swing",
         "Garlands & florals",
@@ -296,7 +296,7 @@
   "samples": [
     "A romantic garden wedding for 80 guests in ivory and blush, with fairy lights.",
     "A luxury birthday for 50 guests in champagne and gold, with a floral arch.",
-    "A festive Mehndi for 120 guests with marigolds and lanterns."
+    "A festive henna night for 120 guests with marigolds and lanterns."
   ],
   "colors": {
     "#E8C4C0": "Blush",

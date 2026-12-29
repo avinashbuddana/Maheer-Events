@@ -118,8 +118,8 @@ export default function Page_de_baby_bridal_shower_dekoration() {
                 {"Geburtstage "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/de/mehndi-nikah-dekoration"}>
-                {"Mehndi & Nikah "}
+              <a href={"/de/henna-abend-trauung-dekoration"}>
+                {"Henna-Abend & Trauung "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/de/firmenevent-dekoration"}>

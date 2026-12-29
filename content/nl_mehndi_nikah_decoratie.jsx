@@ -16,15 +16,15 @@ export default function Page_nl_mehndi_nikah_decoratie() {
             <span aria-hidden={"true"}>{"/"}</span>
             <a href={"/nl#events"}>{"Vieringen"}</a>
             <span aria-hidden={"true"}>{"/"}</span>
-            <span>{"Mehndi & Nikah"}</span>
+            <span>{"Henna-avond & ceremonie"}</span>
           </nav>
           <section className={"detail-hero"}>
             <div>
               <p className={"eyebrow"}>{"Nederland & Duitsland"}</p>
-              <h1>{"Mehndi & Nikah bloemendecoratie"}</h1>
+              <h1>{"Decoratie voor henna-avond & ceremonie"}</h1>
               <p>
                 {
-                  "Van kleurrijke Mehndi-avonden tot een ingetogen Nikah-ceremonie: we eren tradities en geven ruimte aan persoonlijke smaak, met bloemenpodia, fijne bloemslingers, zitplekken en sfeervolle lantaarns."
+                  "Van kleurrijke henna-avonden tot een ingetogen huwelijksceremonie: we eren tradities en geven ruimte aan persoonlijke smaak, met bloemenpodia, fijne bloemslingers, zitplekken en sfeervolle lantaarns."
                 }
               </p>
               <a className={"button"} href={"/nl?event=mehndi#contact"}>
@@ -33,11 +33,11 @@ export default function Page_nl_mehndi_nikah_decoratie() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/mehndi-nikah-stage.jpeg"}
-                alt={"Mehndi- en Nikah-podium met gouden stoelen, bloemen en een boogvormige achtergrond"}
+                src={"/photos/henna-ceremony-stage.jpeg"}
+                alt={"Podium voor henna-avond en ceremonie met gouden stoelen, bloemen en een boogvormige achtergrond"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Mehndi- en Nikah-podium"}</figcaption>
+              <figcaption>{"Podium voor henna-avond en ceremonie"}</figcaption>
             </figure>
           </section>
         </div>
@@ -85,7 +85,7 @@ export default function Page_nl_mehndi_nikah_decoratie() {
             </details>
             <details>
               <summary>
-                {"Kunnen Mehndi en Nikah verschillende kleurenpaletten hebben?"}
+                {"Kunnen de henna-avond en ceremonie verschillende kleurenpaletten hebben?"}
               </summary>
               <p>
                 {

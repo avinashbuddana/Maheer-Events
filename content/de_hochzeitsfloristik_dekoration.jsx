@@ -33,11 +33,14 @@ export default function Page_de_hochzeitsfloristik_dekoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/wedding-floral-styling.webp"}
-                alt={"Hochzeitsbühne mit Blumenbogen und goldener Sitzgruppe"}
+                src={"/photos/maheer-wedding.webp"}
+                alt={"Goldener Traubogen mit Rosen, Kerzen und Maheer Events Willkommensschild"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Hochzeitsfloristik"}</figcaption>
+              <figcaption className={"photo-tagline"}>
+                <strong>{"Eure Liebesgeschichte in voller Blüte"}</strong>
+                <small>{"3D-Designkonzept von Maheer Events"}</small>
+              </figcaption>
             </figure>
           </section>
         </div>
@@ -106,8 +109,8 @@ export default function Page_de_hochzeitsfloristik_dekoration() {
                 {"Geburtstage "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/de/mehndi-nikah-dekoration"}>
-                {"Mehndi & Nikah "}
+              <a href={"/de/henna-abend-trauung-dekoration"}>
+                {"Henna-Abend & Trauung "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/de/baby-bridal-shower-dekoration"}>

@@ -120,7 +120,7 @@
       "id": "wedding",
       "name": "Bruiloften",
       "desc": "Ceremoniebogen, elegante dinertafels en prachtige bloemen.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "url": "/nl/bruiloft-decoratie-bloemen",
       "features": [
         "Ceremoniestyling",
@@ -154,10 +154,10 @@
     },
     {
       "id": "mehndi",
-      "name": "Mehndi & Nikah",
+      "name": "Henna-avond & ceremonie",
       "desc": "Traditie, rijke kleuren en bloemcomposities.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "url": "/nl/mehndi-nikah-decoratie",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "url": "/nl/henna-avond-ceremonie-decoratie",
       "features": [
         "Podium & schommel",
         "Bloemslingers & bloemen",
@@ -296,7 +296,7 @@
   "samples": [
     "Een romantische tuinbruiloft voor 80 gasten in ivoor en blush, met lichtslingers.",
     "Een luxe verjaardag voor 50 gasten in champagne en goud, met een bloemenboog.",
-    "Een feestelijke Mehndi voor 120 gasten met oranje bloemen en lantaarns."
+    "Een feestelijke henna-avond voor 120 gasten met oranje bloemen en lantaarns."
   ],
   "colors": {
     "#E8C4C0": "Blush",

@@ -93,7 +93,7 @@ export default function Page_de_home() {
         <div className={"experience-line"}>
           <a href={"/de/hochzeitsfloristik-dekoration"}>{"Hochzeiten"}</a>
           <a href={"/de/verlobungsdekoration"}>{"Verlobungen"}</a>
-          <a href={"/de/mehndi-nikah-dekoration"}>{"Mehndi & Nikah"}</a>
+          <a href={"/de/henna-abend-trauung-dekoration"}>{"Henna-Abend & Trauung"}</a>
           <a href={"/de/firmenevent-dekoration"}>{"Firmenevents"}</a>
         </div>
         {"\n"}
@@ -121,10 +121,14 @@ export default function Page_de_home() {
                 aria-label={"Styling entdecken – Hochzeiten"}
               >
                 <img
-                  src={"/photos/wedding-floral-styling.webp"}
+                  src={"/photos/maheer-wedding.webp"}
                   alt={"Hochzeiten"}
                   loading={"lazy"}
                 />
+                <span className={"photo-tagline"}>
+                  <strong>{"Eure Liebesgeschichte in voller Blüte"}</strong>
+                  <small>{"3D-Designkonzept von Maheer Events"}</small>
+                </span>
               </a>
               <div className={"service-copy"}>
                 <h3>
@@ -212,24 +216,24 @@ export default function Page_de_home() {
             <article className={"service"}>
               <a
                 className={"service-image"}
-                href={"/de/mehndi-nikah-dekoration"}
-                aria-label={"Styling entdecken – Mehndi & Nikah"}
+                href={"/de/henna-abend-trauung-dekoration"}
+                aria-label={"Styling entdecken – Henna-Abend & Trauung"}
               >
                 <img
-                  src={"/photos/mehndi-nikah-stage.jpeg"}
-                  alt={"Mehndi & Nikah"}
+                  src={"/photos/henna-ceremony-stage.jpeg"}
+                  alt={"Henna-Abend & Trauung"}
                   loading={"lazy"}
                 />
               </a>
               <div className={"service-copy"}>
                 <h3>
-                  <a href={"/de/mehndi-nikah-dekoration"}>{"Mehndi & Nikah"}</a>
+                  <a href={"/de/henna-abend-trauung-dekoration"}>{"Henna-Abend & Trauung"}</a>
                 </h3>
                 <p>{"Tradition, reiche Farben und Blumenkompositionen."}</p>
                 <div className={"service-links"}>
                   <a
                     className={"textlink"}
-                    href={"/de/mehndi-nikah-dekoration"}
+                    href={"/de/henna-abend-trauung-dekoration"}
                   >
                     {"Styling entdecken "}
                     <span aria-hidden={"true"}>{"→"}</span>
@@ -348,17 +352,17 @@ export default function Page_de_home() {
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/photos/mehndi-detail.jpg"}
-              data-caption={"Mehndi-Girlanden"}
-              aria-label={"Bild ansehen – Mehndi-Girlanden"}
+              data-image={"/photos/henna-garlands.jpg"}
+              data-caption={"Blumengirlanden"}
+              aria-label={"Bild ansehen – Blumengirlanden"}
             >
               <img
-                src={"/photos/mehndi-detail.jpg"}
-                alt={"Mehndi-Girlanden"}
+                src={"/photos/henna-garlands.jpg"}
+                alt={"Blumengirlanden"}
                 loading={"lazy"}
               />
               <span>
-                {"Mehndi-Girlanden "}
+                {"Blumengirlanden "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>

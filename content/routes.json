@@ -6,7 +6,7 @@
       "event": null,
       "title": "Wedding & Event Styling in the Netherlands and Germany | Maheer Events",
       "description": "Luxury floral design and event styling in the Netherlands and Germany.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/en"
     },
     "/nl": {
@@ -15,7 +15,7 @@
       "event": null,
       "title": "Bruiloft & Eventstyling in Nederland en Duitsland | Maheer Events",
       "description": "Luxe bloemendesign en eventstyling in Nederland en Duitsland.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/nl"
     },
     "/de": {
@@ -24,7 +24,7 @@
       "event": null,
       "title": "Hochzeitsfloristik & Eventstyling in den Niederlanden und Deutschland | Maheer Events",
       "description": "Exklusives Blumendesign und Eventstyling in den Niederlanden und Deutschland.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/de"
     },
     "/en/wedding-floral-design": {
@@ -33,7 +33,7 @@
       "event": "wedding",
       "title": "Wedding flowers & event styling | Maheer Events",
       "description": "Wedding flowers & event styling in the Netherlands and Germany. Ceremony arches, elegant reception tables and breathtaking florals.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/en/wedding-floral-design"
     },
     "/nl/bruiloft-decoratie-bloemen": {
@@ -42,7 +42,7 @@
       "event": "wedding",
       "title": "Bruiloft decoratie & bloemenstyling | Maheer Events",
       "description": "Bruiloft decoratie & bloemenstyling in Nederland en Duitsland. Ceremoniebogen, elegante dinertafels en prachtige bloemen.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/nl/bruiloft-decoratie-bloemen"
     },
     "/de/hochzeitsfloristik-dekoration": {
@@ -51,7 +51,7 @@
       "event": "wedding",
       "title": "Hochzeitsfloristik & Hochzeitsdekoration | Maheer Events",
       "description": "Hochzeitsfloristik & Hochzeitsdekoration in den Niederlanden und Deutschland. Traubögen, elegante Festtafeln und atemberaubende Blumen.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "path": "/de/hochzeitsfloristik-dekoration"
     },
     "/en/engagement-decoration": {
@@ -108,32 +108,32 @@
       "image": "/photos/birthday-styling.webp",
       "path": "/de/geburtstagsdekoration"
     },
-    "/en/mehndi-nikah-decoration": {
+    "/en/henna-night-ceremony-decoration": {
       "locale": "en",
-      "slug": "mehndi-nikah-decoration",
+      "slug": "henna-night-ceremony-decoration",
       "event": "mehndi",
-      "title": "Mehndi & Nikah floral decoration | Maheer Events",
-      "description": "Mehndi & Nikah floral decoration in the Netherlands and Germany. Tradition, rich colour and floral compositions.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "path": "/en/mehndi-nikah-decoration"
+      "title": "Henna night & ceremony decoration | Maheer Events",
+      "description": "Henna night & ceremony decoration in the Netherlands and Germany. Tradition, rich colour and floral compositions.",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "path": "/en/henna-night-ceremony-decoration"
     },
-    "/nl/mehndi-nikah-decoratie": {
+    "/nl/henna-avond-ceremonie-decoratie": {
       "locale": "nl",
-      "slug": "mehndi-nikah-decoratie",
+      "slug": "henna-avond-ceremonie-decoratie",
       "event": "mehndi",
-      "title": "Mehndi & Nikah bloemendecoratie | Maheer Events",
-      "description": "Mehndi & Nikah bloemendecoratie in Nederland en Duitsland. Traditie, rijke kleuren en bloemcomposities.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "path": "/nl/mehndi-nikah-decoratie"
+      "title": "Decoratie voor henna-avond & ceremonie | Maheer Events",
+      "description": "Decoratie voor henna-avond & ceremonie in Nederland en Duitsland. Traditie, rijke kleuren en bloemcomposities.",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "path": "/nl/henna-avond-ceremonie-decoratie"
     },
-    "/de/mehndi-nikah-dekoration": {
+    "/de/henna-abend-trauung-dekoration": {
       "locale": "de",
-      "slug": "mehndi-nikah-dekoration",
+      "slug": "henna-abend-trauung-dekoration",
       "event": "mehndi",
-      "title": "Mehndi & Nikah Blumendekoration | Maheer Events",
-      "description": "Mehndi & Nikah Blumendekoration in den Niederlanden und Deutschland. Tradition, reiche Farben und Blumenkompositionen.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "path": "/de/mehndi-nikah-dekoration"
+      "title": "Deko für Henna-Abend & Trauung | Maheer Events",
+      "description": "Deko für Henna-Abend & Trauung in den Niederlanden und Deutschland. Tradition, reiche Farben und Blumenkompositionen.",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "path": "/de/henna-abend-trauung-dekoration"
     },
     "/en/baby-bridal-shower-styling": {
       "locale": "en",
@@ -230,15 +230,18 @@
     "birthday-event-styling.html": "/en/birthday-event-styling",
     "verjaardag-decoratie.html": "/nl/verjaardag-decoratie",
     "geburtstagsdekoration.html": "/de/geburtstagsdekoration",
-    "mehndi-nikah-decoration.html": "/en/mehndi-nikah-decoration",
-    "mehndi-nikah-decoratie.html": "/nl/mehndi-nikah-decoratie",
-    "mehndi-nikah-dekoration.html": "/de/mehndi-nikah-dekoration",
+    "mehndi-nikah-decoration.html": "/en/henna-night-ceremony-decoration",
+    "mehndi-nikah-decoratie.html": "/nl/henna-avond-ceremonie-decoratie",
+    "mehndi-nikah-dekoration.html": "/de/henna-abend-trauung-dekoration",
     "baby-bridal-shower-styling.html": "/en/baby-bridal-shower-styling",
     "baby-bridalshower-decoratie.html": "/nl/baby-bridalshower-decoratie",
     "baby-bridal-shower-dekoration.html": "/de/baby-bridal-shower-dekoration",
     "corporate-event-styling.html": "/en/corporate-event-styling",
     "bedrijfsevent-decoratie.html": "/nl/bedrijfsevent-decoratie",
-    "firmenevent-dekoration.html": "/de/firmenevent-dekoration"
+    "firmenevent-dekoration.html": "/de/firmenevent-dekoration",
+    "en/mehndi-nikah-decoration": "/en/henna-night-ceremony-decoration",
+    "nl/mehndi-nikah-decoratie": "/nl/henna-avond-ceremonie-decoratie",
+    "de/mehndi-nikah-dekoration": "/de/henna-abend-trauung-dekoration"
   },
   "slugs": {
     "wedding": {
@@ -257,9 +260,9 @@
       "de": "geburtstagsdekoration"
     },
     "mehndi": {
-      "en": "mehndi-nikah-decoration",
-      "nl": "mehndi-nikah-decoratie",
-      "de": "mehndi-nikah-dekoration"
+      "en": "henna-night-ceremony-decoration",
+      "nl": "henna-avond-ceremonie-decoratie",
+      "de": "henna-abend-trauung-dekoration"
     },
     "shower": {
       "en": "baby-bridal-shower-styling",

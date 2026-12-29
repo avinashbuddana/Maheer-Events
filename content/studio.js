@@ -15,7 +15,7 @@ export const studioCopy = {
     ],
     aboutTitle: "What you can try out",
     about: [
-      ["Backdrops for ceremony and stage", "Compare a floral arch, a full flower wall, soft draping and a floral swing in the same room. It quickly shows which shape suits your ceremony, cake table or Mehndi stage."],
+      ["Backdrops for ceremony and stage", "Compare a floral arch, a full flower wall, soft draping and a floral swing in the same room. It quickly shows which shape suits your ceremony, cake table or henna night stage."],
       ["Round or long tables", "Enter your guest count for an approximate number of tables, then compare round tables with long banquet rows. The final layout depends on your venue’s floor plan."],
       ["Colours, flowers and light", "Move from blush and ivory to marigold and pink, then see how fairy lights, chandeliers, candles or lanterns change the mood after sunset."],
     ],
@@ -44,7 +44,7 @@ export const studioCopy = {
     ],
     aboutTitle: "Das könnt ihr ausprobieren",
     about: [
-      ["Kulissen für Trauung und Bühne", "Vergleicht Blumenbogen, Blumenwand, weiche Stoffbahnen und Blumenschaukel im selben Raum. So seht ihr schnell, welche Form zu Trauung, Tortentisch oder Mehndi-Bühne passt."],
+      ["Kulissen für Trauung und Bühne", "Vergleicht Blumenbogen, Blumenwand, weiche Stoffbahnen und Blumenschaukel im selben Raum. So seht ihr schnell, welche Form zu Trauung, Tortentisch oder Henna-Bühne passt."],
       ["Runde oder lange Tische", "Gebt eure Gästezahl ein und erhaltet eine ungefähre Tischanzahl. Vergleicht dann runde Tische mit langen Tafeln. Die endgültige Anordnung hängt vom Grundriss eurer Location ab."],
       ["Farben, Blumen und Licht", "Wechselt von Rosé und Elfenbein zu Tagetes und Pink und seht, wie Lichterketten, Kronleuchter, Kerzen oder Laternen die Stimmung am Abend verändern."],
     ],
@@ -73,7 +73,7 @@ export const studioCopy = {
     ],
     aboutTitle: "Dit kun je uitproberen",
     about: [
-      ["Achtergronden voor ceremonie en podium", "Vergelijk een bloemenboog, bloemenwand, zachte draperie en bloemenschommel in dezelfde ruimte. Zo zie je snel welke vorm past bij je ceremonie, taarttafel of Mehndi-podium."],
+      ["Achtergronden voor ceremonie en podium", "Vergelijk een bloemenboog, bloemenwand, zachte draperie en bloemenschommel in dezelfde ruimte. Zo zie je snel welke vorm past bij je ceremonie, taarttafel of henna-podium."],
       ["Ronde of lange tafels", "Vul je aantal gasten in voor een schatting van het aantal tafels en vergelijk ronde tafels met lange rijen. De uiteindelijke indeling hangt af van de plattegrond van je locatie."],
       ["Kleuren, bloemen en licht", "Ga van blush en ivoor naar oranje en roze en ontdek hoe lichtslingers, kroonluchters, kaarsen of lantaarns de avondsfeer veranderen."],
     ],

@@ -106,8 +106,8 @@ export default function Page_de_geburtstagsdekoration() {
                 {"Verlobungen "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/de/mehndi-nikah-dekoration"}>
-                {"Mehndi & Nikah "}
+              <a href={"/de/henna-abend-trauung-dekoration"}>
+                {"Henna-Abend & Trauung "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/de/baby-bridal-shower-dekoration"}>

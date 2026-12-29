@@ -104,8 +104,8 @@ export default function Page_en_birthday_event_styling() {
                 {"Engagements "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/en/mehndi-nikah-decoration"}>
-                {"Mehndi & Nikah "}
+              <a href={"/en/henna-night-ceremony-decoration"}>
+                {"Henna night & ceremony "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/en/baby-bridal-shower-styling"}>

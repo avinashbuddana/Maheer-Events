@@ -33,11 +33,14 @@ export default function Page_en_wedding_floral_design() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/wedding-floral-styling.webp"}
-                alt={"Wedding stage with floral arch and gold seating"}
+                src={"/photos/maheer-wedding.webp"}
+                alt={"Gold ring arch with roses, candles and a Maheer Events welcome sign"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Wedding floral styling"}</figcaption>
+              <figcaption className={"photo-tagline"}>
+                <strong>{"Your love story, in full bloom"}</strong>
+                <small>{"3D design concept by Maheer Events"}</small>
+              </figcaption>
             </figure>
           </section>
         </div>
@@ -106,8 +109,8 @@ export default function Page_en_wedding_floral_design() {
                 {"Birthdays "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/en/mehndi-nikah-decoration"}>
-                {"Mehndi & Nikah "}
+              <a href={"/en/henna-night-ceremony-decoration"}>
+                {"Henna night & ceremony "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/en/baby-bridal-shower-styling"}>

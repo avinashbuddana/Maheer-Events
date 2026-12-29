@@ -120,7 +120,7 @@
       "id": "wedding",
       "name": "Hochzeiten",
       "desc": "Traubögen, elegante Festtafeln und atemberaubende Blumen.",
-      "image": "/photos/wedding-floral-styling.webp",
+      "image": "/photos/maheer-wedding.webp",
       "url": "/de/hochzeitsfloristik-dekoration",
       "features": [
         "Trauungsgestaltung",
@@ -154,10 +154,10 @@
     },
     {
       "id": "mehndi",
-      "name": "Mehndi & Nikah",
+      "name": "Henna-Abend & Trauung",
       "desc": "Tradition, reiche Farben und Blumenkompositionen.",
-      "image": "/photos/mehndi-nikah-stage.jpeg",
-      "url": "/de/mehndi-nikah-dekoration",
+      "image": "/photos/henna-ceremony-stage.jpeg",
+      "url": "/de/henna-abend-trauung-dekoration",
       "features": [
         "Bühne & Schaukel",
         "Girlanden & Blumen",
@@ -296,7 +296,7 @@
   "samples": [
     "Eine romantische Gartenhochzeit für 80 Gäste in Elfenbein und Rosé mit Lichterketten.",
     "Ein luxuriöser Geburtstag für 50 Gäste in Champagner und Gold, mit Blumenbogen.",
-    "Ein festliches Mehndi für 120 Gäste mit Tagetes und Laternen."
+    "Ein festlicher Henna-Abend für 120 Gäste mit Tagetes und Laternen."
   ],
   "colors": {
     "#E8C4C0": "Rosé",

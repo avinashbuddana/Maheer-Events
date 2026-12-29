@@ -16,15 +16,15 @@ export default function Page_de_mehndi_nikah_dekoration() {
             <span aria-hidden={"true"}>{"/"}</span>
             <a href={"/de#events"}>{"Anlässe"}</a>
             <span aria-hidden={"true"}>{"/"}</span>
-            <span>{"Mehndi & Nikah"}</span>
+            <span>{"Henna-Abend & Trauung"}</span>
           </nav>
           <section className={"detail-hero"}>
             <div>
               <p className={"eyebrow"}>{"Niederlande & Deutschland"}</p>
-              <h1>{"Mehndi & Nikah Blumendekoration"}</h1>
+              <h1>{"Deko für Henna-Abend & Trauung"}</h1>
               <p>
                 {
-                  "Vom farbenfrohen Mehndi-Abend bis zur dezenten Nikah-Zeremonie verbinden wir Tradition mit persönlichem Geschmack: florale Bühnen, feine Girlanden, Sitzbereiche und stimmungsvolle Laternen."
+                  "Vom farbenfrohen Henna-Abend bis zur dezenten Trauung verbinden wir Tradition mit persönlichem Geschmack: florale Bühnen, feine Girlanden, Sitzbereiche und stimmungsvolle Laternen."
                 }
               </p>
               <a className={"button"} href={"/de?event=mehndi#contact"}>
@@ -33,11 +33,11 @@ export default function Page_de_mehndi_nikah_dekoration() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/mehndi-nikah-stage.jpeg"}
-                alt={"Mehndi- und Nikah-Bühne mit goldenen Stühlen, Blumen und einem dekorativen Bogen"}
+                src={"/photos/henna-ceremony-stage.jpeg"}
+                alt={"Bühne für Henna-Abend und Trauung mit goldenen Stühlen, Blumen und einem dekorativen Bogen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Mehndi- und Nikah-Bühne"}</figcaption>
+              <figcaption>{"Bühne für Henna-Abend und Trauung"}</figcaption>
             </figure>
           </section>
         </div>
@@ -85,7 +85,7 @@ export default function Page_de_mehndi_nikah_dekoration() {
             </details>
             <details>
               <summary>
-                {"Können Mehndi und Nikah unterschiedliche Farbwelten haben?"}
+                {"Können Henna-Abend und Trauung unterschiedliche Farbwelten haben?"}
               </summary>
               <p>
                 {

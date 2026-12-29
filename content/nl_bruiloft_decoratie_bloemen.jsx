@@ -33,11 +33,14 @@ export default function Page_nl_bruiloft_decoratie_bloemen() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/wedding-floral-styling.webp"}
-                alt={"Bruiloftspodium met bloemenboog en gouden zitmeubels"}
+                src={"/photos/maheer-wedding.webp"}
+                alt={"Gouden ringboog met rozen, kaarsen en een welkomstbord van Maheer Events"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Bruiloftsdecoratie"}</figcaption>
+              <figcaption className={"photo-tagline"}>
+                <strong>{"Jullie liefdesverhaal in volle bloei"}</strong>
+                <small>{"3D-ontwerpconcept van Maheer Events"}</small>
+              </figcaption>
             </figure>
           </section>
         </div>
@@ -110,8 +113,8 @@ export default function Page_nl_bruiloft_decoratie_bloemen() {
                 {"Verjaardagen "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/nl/mehndi-nikah-decoratie"}>
-                {"Mehndi & Nikah "}
+              <a href={"/nl/henna-avond-ceremonie-decoratie"}>
+                {"Henna-avond & ceremonie "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/nl/baby-bridalshower-decoratie"}>

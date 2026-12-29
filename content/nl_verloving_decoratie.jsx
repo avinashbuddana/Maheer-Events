@@ -108,8 +108,8 @@ export default function Page_nl_verloving_decoratie() {
                 {"Verjaardagen "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
-              <a href={"/nl/mehndi-nikah-decoratie"}>
-                {"Mehndi & Nikah "}
+              <a href={"/nl/henna-avond-ceremonie-decoratie"}>
+                {"Henna-avond & ceremonie "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </a>
               <a href={"/nl/baby-bridalshower-decoratie"}>

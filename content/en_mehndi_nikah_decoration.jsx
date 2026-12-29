@@ -16,15 +16,15 @@ export default function Page_en_mehndi_nikah_decoration() {
             <span aria-hidden={"true"}>{"/"}</span>
             <a href={"/en#events"}>{"Celebrations"}</a>
             <span aria-hidden={"true"}>{"/"}</span>
-            <span>{"Mehndi & Nikah"}</span>
+            <span>{"Henna night & ceremony"}</span>
           </nav>
           <section className={"detail-hero"}>
             <div>
               <p className={"eyebrow"}>{"The Netherlands & Germany"}</p>
-              <h1>{"Mehndi & Nikah floral decoration"}</h1>
+              <h1>{"Henna night & ceremony decoration"}</h1>
               <p>
                 {
-                  "From colourful Mehndi evenings to an understated Nikah ceremony, our approach celebrates tradition while making room for personal taste. Think floral stages, delicate garlands, thoughtful seating and atmospheric lanterns."
+                  "From colourful henna nights to an understated wedding ceremony, our approach celebrates tradition while making room for personal taste. Think floral stages, delicate garlands, thoughtful seating and atmospheric lanterns."
                 }
               </p>
               <a className={"button"} href={"/en?event=mehndi#contact"}>
@@ -33,11 +33,11 @@ export default function Page_en_mehndi_nikah_decoration() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/mehndi-nikah-stage.jpeg"}
-                alt={"Mehndi and Nikah stage with gold chairs, floral arrangements and an arched backdrop"}
+                src={"/photos/henna-ceremony-stage.jpeg"}
+                alt={"Henna night and ceremony stage with gold chairs, floral arrangements and an arched backdrop"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Mehndi & Nikah stage"}</figcaption>
+              <figcaption>{"Henna night & ceremony stage"}</figcaption>
             </figure>
           </section>
         </div>
@@ -81,7 +81,7 @@ export default function Page_en_mehndi_nikah_decoration() {
             </details>
             <details>
               <summary>
-                {"Can Mehndi and Nikah have different colour palettes?"}
+                {"Can the henna night and ceremony have different colour palettes?"}
               </summary>
               <p>
                 {

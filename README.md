@@ -31,7 +31,7 @@ The start script loads local environment files, copies static assets into the st
 | Deutsch | /de | /de/hochzeitsfloristik-dekoration |
 | Nederlands | /nl | /nl/bruiloft-decoratie-bloemen |
 
-All six categories (weddings, engagements, birthdays, Mehndi/Nikah, showers, corporate events) have unique editorial pages in all three languages. Each language also has a dedicated 3D design studio page (`/en/3d-event-design-studio`, `/de/3d-eventdesign-studio`, `/nl/3d-event-designstudio`). There are 24 marketing/SEO pages, plus 6 localized privacy/legal draft pages.
+All six categories (weddings, engagements, birthdays, henna night/ceremony, showers, corporate events) have unique editorial pages in all three languages. Each language also has a dedicated 3D design studio page (`/en/3d-event-design-studio`, `/de/3d-eventdesign-studio`, `/nl/3d-event-designstudio`). There are 24 marketing/SEO pages, plus 6 localized privacy/legal draft pages.
 
 The studio (`components/Studio.jsx`, `public/assets/studio.js`, `public/assets/venue.js`) is shared by the homepage and the studio pages. Shared design links keep the design in the URL hash, so it is never sent to the server or indexed; `public/assets/share.js` validates it.
 
