@@ -212,3 +212,8 @@ html.motion-paused .motion-enter{animation:none!important;opacity:1;transform:no
 .detail-hero .detail-photo{height:clamp(420px,46vw,660px);border-radius:999px 999px 0 0}
 @media(min-width:901px){.gallery-grid .gallery-item:nth-child(even){margin-top:48px}}
 @media(max-width:600px){.services .service-image{aspect-ratio:.95}}
+
+.shower-gallery{padding-block:0 48px}
+.shower-gallery figure{margin:0;max-width:850px}
+.shower-gallery img{display:block;width:100%;height:auto}
+.shower-gallery figcaption{margin-top:10px;color:var(--mute);font-size:14px}

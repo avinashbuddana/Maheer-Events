@@ -33,11 +33,11 @@ export default function Page_nl_bruiloft_decoratie_bloemen() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/wedding-3d.jpg"}
-                alt={"Bruiloft decoratie & bloemenstyling – 3D-ontwerpconcept"}
+                src={"/photos/wedding-floral-styling.webp"}
+                alt={"Bruiloftspodium met bloemenboog en gouden zitmeubels"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-ontwerpconcept"}</figcaption>
+              <figcaption>{"Bruiloftsdecoratie"}</figcaption>
             </figure>
           </section>
         </div>

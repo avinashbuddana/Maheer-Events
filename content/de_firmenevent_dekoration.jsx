@@ -33,13 +33,11 @@ export default function Page_de_firmenevent_dekoration() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/corporate-3d.jpg"}
-                alt={
-                  "Firmenevent Dekoration & Blumeninstallationen – 3D-Designkonzept"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Firmenevent-Bühne mit beleuchteten Bögen und Blumen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-Designkonzept"}</figcaption>
+              <figcaption>{"Firmenevent Dekoration"}</figcaption>
             </figure>
           </section>
         </div>

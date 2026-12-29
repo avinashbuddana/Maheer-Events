@@ -33,11 +33,11 @@ export default function Page_de_hochzeitsfloristik_dekoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/wedding-3d.jpg"}
-                alt={"Hochzeitsfloristik & Hochzeitsdekoration – 3D-Designkonzept"}
+                src={"/photos/wedding-floral-styling.webp"}
+                alt={"Hochzeitsbühne mit Blumenbogen und goldener Sitzgruppe"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-Designkonzept"}</figcaption>
+              <figcaption>{"Hochzeitsfloristik"}</figcaption>
             </figure>
           </section>
         </div>

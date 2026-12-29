@@ -33,13 +33,11 @@ export default function Page_en_corporate_event_styling() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/corporate-3d.jpg"}
-                alt={
-                  "Corporate event styling & floral installations – 3D design concept"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Brand event stage with illuminated arches and floral arrangements"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D design concept"}</figcaption>
+              <figcaption>{"Brand event styling"}</figcaption>
             </figure>
           </section>
         </div>

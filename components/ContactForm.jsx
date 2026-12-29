@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { dictionaries, legalSlugs } from "../lib/site.js";
 const copy = {
   en: {
@@ -58,6 +58,13 @@ export default function ContactForm({ locale }) {
   const { t, events } = dictionaries[locale],
     c = copy[locale];
   const [state, setState] = useState("idle");
+  const typeSelect = useRef(null);
+  useEffect(() => {
+    const event = new URLSearchParams(window.location.search).get("event");
+    if (typeSelect.current && events.some(item => item.id === event)) {
+      typeSelect.current.value = event;
+    }
+  }, [events]);
   async function submit(e) {
     e.preventDefault();
     if (state === "sending") return;
@@ -111,7 +118,7 @@ export default function ContactForm({ locale }) {
         </label>
         <label>
           {t.eventType}
-          <select name="type" required defaultValue="">
+          <select ref={typeSelect} name="type" required defaultValue="">
             <option value="">{t.choose}</option>
             {events.map((ev) => (
               <option value={ev.id} key={ev.id}>

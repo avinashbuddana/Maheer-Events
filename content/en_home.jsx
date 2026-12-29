@@ -1,3 +1,4 @@
+import HeroSection from "../components/hero/HeroSection";
 import { Header, Footer, HomeFAQ } from "../components/Shell.jsx";
 import Studio from "../components/Studio.jsx";
 import ContactForm from "../components/ContactForm.jsx";
@@ -12,85 +13,7 @@ export default function Page_en_home() {
       <Header locale={locale} event={event} />
       <main id={"main"}>
         {"\n"}
-        <section className={"hero hero-editorial"}>
-          <figure className={"hero-media"}>
-            <picture>
-              <source
-                media={"(max-width:600px)"}
-                srcSet={"/img/hero-mobile.webp"}
-              />
-              <source srcSet={"/img/hero-editorial.webp"} type={"image/webp"} />
-              <img
-                className={"hero-photo"}
-                src={"/img/hero-editorial.jpg"}
-                alt={
-                  "Concept of a candlelit wedding table with ivory and burgundy flowers in a historic stone manor"
-                }
-                fetchPriority={"high"}
-                width={"1672"}
-                height={"941"}
-              />
-            </picture>
-            <figcaption>{"Floral concept visual"}</figcaption>
-          </figure>
-          <div className={"hero-depth"} aria-hidden={"true"}>
-            <div className={"hero-petal-layer hero-petal-one"}>
-              <img src={"/r/petal1.webp"} alt={""} />
-            </div>
-            <div className={"hero-petal-layer hero-petal-two"}>
-              <img src={"/r/petal2.webp"} alt={""} />
-            </div>
-            <div className={"hero-petal-layer hero-petal-three"}>
-              <img src={"/r/petal0.webp"} alt={""} />
-            </div>
-          </div>
-          <div className={"hero-scrim"}></div>
-          <div className={"hero-copy"}>
-            <div className={"hero-inner"}>
-              <p className={"eyebrow"}>
-                {"Floral design & bespoke celebrations"}
-              </p>
-              <h1>
-                {"Event styling"}
-                <br />
-                <em>{"with feeling."}</em>
-              </h1>
-              <p className={"hero-desc"}>
-                {
-                  "Wedding flowers, floral installations and beautifully personal celebrations in the Netherlands and Germany."
-                }
-              </p>
-              <div className={"hero-actions"}>
-                <a className={"button"} href={"#contact"}>
-                  {"Let’s plan your event "}
-                  <span aria-hidden={"true"}>{"→"}</span>
-                </a>
-                <a className={"textlink"} href={"#events"}>
-                  {"Discover styling "}
-                  <span aria-hidden={"true"}>{"↓"}</span>
-                </a>
-              </div>
-            </div>
-            <div className={"hero-base"}>
-              <span>{"The Netherlands & Germany"}</span>
-              <a href={"#atelier"}>
-                {"Explore the 3D atelier "}
-                <span aria-hidden={"true"}>{"→"}</span>
-              </a>
-              <button
-                type={"button"}
-                className={"motion-toggle"}
-                id={"motionToggle"}
-                aria-pressed={"false"}
-              >
-                <span className={"motion-symbol"} aria-hidden={"true"}>
-                  {"Ⅱ"}
-                </span>{" "}
-                <span id={"motionLabel"}>{"Pause motion"}</span>
-              </button>
-            </div>
-          </div>
-        </section>
+        <HeroSection locale="en" />
         {"\n"}
         <div className={"experience-line"}>
           <a href={"/en/wedding-floral-design"}>{"Weddings"}</a>
@@ -123,7 +46,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Weddings"}
               >
                 <img
-                  src={"/photos/wedding-3d.jpg"}
+                  src={"/photos/wedding-floral-styling.webp"}
                   alt={"Weddings"}
                   loading={"lazy"}
                 />
@@ -155,7 +78,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Engagements"}
               >
                 <img
-                  src={"/photos/engagement-3d.jpg"}
+                  src={"/photos/engagement-proposal.jpeg"}
                   alt={"Engagements"}
                   loading={"lazy"}
                 />
@@ -183,7 +106,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Birthdays"}
               >
                 <img
-                  src={"/photos/birthday-3d.jpg"}
+                  src={"/photos/birthday-styling.webp"}
                   alt={"Birthdays"}
                   loading={"lazy"}
                 />
@@ -213,7 +136,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Mehndi & Nikah"}
               >
                 <img
-                  src={"/photos/mehndi.jpg"}
+                  src={"/photos/mehndi-nikah-stage.jpeg"}
                   alt={"Mehndi & Nikah"}
                   loading={"lazy"}
                 />
@@ -244,7 +167,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Baby & bridal showers"}
               >
                 <img
-                  src={"/photos/shower-3d.jpg"}
+                  src={"/photos/baby-shower.webp"}
                   alt={"Baby & bridal showers"}
                   loading={"lazy"}
                 />
@@ -279,7 +202,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Brand events"}
               >
                 <img
-                  src={"/photos/corporate-3d.jpg"}
+                  src={"/photos/brand-event-styling.webp"}
                   alt={"Brand events"}
                   loading={"lazy"}
                 />

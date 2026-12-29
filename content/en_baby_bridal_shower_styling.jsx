@@ -33,15 +33,21 @@ export default function Page_en_baby_bridal_shower_styling() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/shower-3d.jpg"}
-                alt={"Baby shower & bridal shower styling – 3D design concept"}
+                src={"/photos/baby-shower.webp"}
+                alt={"Baby shower with pastel balloons, flowers and a sofa"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D design concept"}</figcaption>
+              <figcaption>{"Baby shower styling"}</figcaption>
             </figure>
           </section>
         </div>
         {"\n"}
+        <section className={"shell shower-gallery"}>
+          <figure>
+            <img src={"/photos/bridal-shower.webp"} alt={"Bridal shower with pink florals and illuminated backdrop"} loading={"lazy"} />
+            <figcaption>{"Bridal shower styling"}</figcaption>
+          </figure>
+        </section>
         <section className={"detail-intro"}>
           <div className={"shell detail-intro-grid"}>
             <div>

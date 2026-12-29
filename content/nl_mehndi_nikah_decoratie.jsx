@@ -33,11 +33,11 @@ export default function Page_nl_mehndi_nikah_decoratie() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/mehndi.jpg"}
-                alt={"Mehndi & Nikah bloemendecoratie – Decoratie-inspiratie"}
+                src={"/photos/mehndi-nikah-stage.jpeg"}
+                alt={"Mehndi- en Nikah-podium met gouden stoelen, bloemen en een boogvormige achtergrond"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Decoratie-inspiratie"}</figcaption>
+              <figcaption>{"Mehndi- en Nikah-podium"}</figcaption>
             </figure>
           </section>
         </div>

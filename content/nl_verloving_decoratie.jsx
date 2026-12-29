@@ -33,11 +33,11 @@ export default function Page_nl_verloving_decoratie() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/engagement-3d.jpg"}
-                alt={"Verloving & aanzoek decoratie – 3D-ontwerpconcept"}
+                src={"/photos/engagement-proposal.jpeg"}
+                alt={"Verlovingsdecoratie met roze en witte bloemen en kristallen kroonluchters"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-ontwerpconcept"}</figcaption>
+              <figcaption>{"Verlovingsdecoratie"}</figcaption>
             </figure>
           </section>
         </div>

@@ -33,13 +33,11 @@ export default function Page_nl_bedrijfsevent_decoratie() {
             </div>
             <figure className={"detail-photo"}>
               <img
-                src={"/photos/corporate-3d.jpg"}
-                alt={
-                  "Bedrijfsevent decoratie & bloeminstallaties – 3D-ontwerpconcept"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Bedrijfseventpodium met verlichte bogen en bloemen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-ontwerpconcept"}</figcaption>
+              <figcaption>{"Bedrijfsevent decoratie"}</figcaption>
             </figure>
           </section>
         </div>

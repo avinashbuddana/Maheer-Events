@@ -120,7 +120,7 @@
       "id": "wedding",
       "name": "Hochzeiten",
       "desc": "Traubögen, elegante Festtafeln und atemberaubende Blumen.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "url": "/de/hochzeitsfloristik-dekoration",
       "features": [
         "Trauungsgestaltung",
@@ -132,7 +132,7 @@
       "id": "engagement",
       "name": "Verlobungen",
       "desc": "Intime Kulissen für die wichtigste Frage.",
-      "image": "/photos/engagement-3d.jpg",
+      "image": "/photos/engagement-proposal.jpeg",
       "url": "/de/verlobungsdekoration",
       "features": [
         "Antragskulisse",
@@ -144,7 +144,7 @@
       "id": "birthday",
       "name": "Geburtstage",
       "desc": "Besondere Geburtstage mit einer eleganten, persönlichen Note.",
-      "image": "/photos/birthday-3d.jpg",
+      "image": "/photos/birthday-styling.webp",
       "url": "/de/geburtstagsdekoration",
       "features": [
         "Statement-Kulisse",
@@ -156,7 +156,7 @@
       "id": "mehndi",
       "name": "Mehndi & Nikah",
       "desc": "Tradition, reiche Farben und Blumenkompositionen.",
-      "image": "/photos/mehndi.jpg",
+      "image": "/photos/mehndi-nikah-stage.jpeg",
       "url": "/de/mehndi-nikah-dekoration",
       "features": [
         "Bühne & Schaukel",
@@ -168,7 +168,7 @@
       "id": "shower",
       "name": "Baby- & Bridal-Shower",
       "desc": "Sanfte Farben und liebevolle Details für einen Neuanfang.",
-      "image": "/photos/shower-3d.jpg",
+      "image": "/photos/baby-shower.webp",
       "url": "/de/baby-bridal-shower-dekoration",
       "features": [
         "Blumenkulisse",
@@ -180,7 +180,7 @@
       "id": "corporate",
       "name": "Firmenevents",
       "desc": "Unverwechselbares Styling für Launches, Dinner und Events.",
-      "image": "/photos/corporate-3d.jpg",
+      "image": "/photos/brand-event-styling.webp",
       "url": "/de/firmenevent-dekoration",
       "features": [
         "Markeninstallation",

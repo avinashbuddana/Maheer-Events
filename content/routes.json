@@ -6,7 +6,7 @@
       "event": null,
       "title": "Wedding & Event Styling in the Netherlands and Germany | Maheer Events",
       "description": "Luxury floral design and event styling in the Netherlands and Germany.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/en"
     },
     "/nl": {
@@ -15,7 +15,7 @@
       "event": null,
       "title": "Bruiloft & Eventstyling in Nederland en Duitsland | Maheer Events",
       "description": "Luxe bloemendesign en eventstyling in Nederland en Duitsland.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/nl"
     },
     "/de": {
@@ -24,7 +24,7 @@
       "event": null,
       "title": "Hochzeitsfloristik & Eventstyling in den Niederlanden und Deutschland | Maheer Events",
       "description": "Exklusives Blumendesign und Eventstyling in den Niederlanden und Deutschland.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/de"
     },
     "/en/wedding-floral-design": {
@@ -33,7 +33,7 @@
       "event": "wedding",
       "title": "Wedding flowers & event styling | Maheer Events",
       "description": "Wedding flowers & event styling in the Netherlands and Germany. Ceremony arches, elegant reception tables and breathtaking florals.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/en/wedding-floral-design"
     },
     "/nl/bruiloft-decoratie-bloemen": {
@@ -42,7 +42,7 @@
       "event": "wedding",
       "title": "Bruiloft decoratie & bloemenstyling | Maheer Events",
       "description": "Bruiloft decoratie & bloemenstyling in Nederland en Duitsland. Ceremoniebogen, elegante dinertafels en prachtige bloemen.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/nl/bruiloft-decoratie-bloemen"
     },
     "/de/hochzeitsfloristik-dekoration": {
@@ -51,7 +51,7 @@
       "event": "wedding",
       "title": "Hochzeitsfloristik & Hochzeitsdekoration | Maheer Events",
       "description": "Hochzeitsfloristik & Hochzeitsdekoration in den Niederlanden und Deutschland. Traubögen, elegante Festtafeln und atemberaubende Blumen.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "path": "/de/hochzeitsfloristik-dekoration"
     },
     "/en/engagement-decoration": {
@@ -60,7 +60,7 @@
       "event": "engagement",
       "title": "Engagement & proposal decoration | Maheer Events",
       "description": "Engagement & proposal decoration in the Netherlands and Germany. Intimate settings for a once-in-a-lifetime question.",
-      "image": "/photos/engagement-3d.jpg",
+      "image": "/photos/engagement-proposal.jpeg",
       "path": "/en/engagement-decoration"
     },
     "/nl/verloving-decoratie": {
@@ -69,7 +69,7 @@
       "event": "engagement",
       "title": "Verloving & aanzoek decoratie | Maheer Events",
       "description": "Verloving & aanzoek decoratie in Nederland en Duitsland. Intieme settings voor een onvergetelijke vraag.",
-      "image": "/photos/engagement-3d.jpg",
+      "image": "/photos/engagement-proposal.jpeg",
       "path": "/nl/verloving-decoratie"
     },
     "/de/verlobungsdekoration": {
@@ -78,7 +78,7 @@
       "event": "engagement",
       "title": "Verlobungsdekoration & Heiratsantrag | Maheer Events",
       "description": "Verlobungsdekoration & Heiratsantrag in den Niederlanden und Deutschland. Intime Kulissen für die wichtigste Frage.",
-      "image": "/photos/engagement-3d.jpg",
+      "image": "/photos/engagement-proposal.jpeg",
       "path": "/de/verlobungsdekoration"
     },
     "/en/birthday-event-styling": {
@@ -87,7 +87,7 @@
       "event": "birthday",
       "title": "Birthday decoration & celebration styling | Maheer Events",
       "description": "Birthday decoration & celebration styling in the Netherlands and Germany. Milestone celebrations with a refined, personal touch.",
-      "image": "/photos/birthday-3d.jpg",
+      "image": "/photos/birthday-styling.webp",
       "path": "/en/birthday-event-styling"
     },
     "/nl/verjaardag-decoratie": {
@@ -96,7 +96,7 @@
       "event": "birthday",
       "title": "Verjaardag decoratie & feeststyling | Maheer Events",
       "description": "Verjaardag decoratie & feeststyling in Nederland en Duitsland. Bijzondere verjaardagen met een verfijnde, persoonlijke touch.",
-      "image": "/photos/birthday-3d.jpg",
+      "image": "/photos/birthday-styling.webp",
       "path": "/nl/verjaardag-decoratie"
     },
     "/de/geburtstagsdekoration": {
@@ -105,7 +105,7 @@
       "event": "birthday",
       "title": "Geburtstagsdekoration & Feststyling | Maheer Events",
       "description": "Geburtstagsdekoration & Feststyling in den Niederlanden und Deutschland. Besondere Geburtstage mit einer eleganten, persönlichen Note.",
-      "image": "/photos/birthday-3d.jpg",
+      "image": "/photos/birthday-styling.webp",
       "path": "/de/geburtstagsdekoration"
     },
     "/en/mehndi-nikah-decoration": {
@@ -114,7 +114,7 @@
       "event": "mehndi",
       "title": "Mehndi & Nikah floral decoration | Maheer Events",
       "description": "Mehndi & Nikah floral decoration in the Netherlands and Germany. Tradition, rich colour and floral compositions.",
-      "image": "/photos/mehndi.jpg",
+      "image": "/photos/mehndi-nikah-stage.jpeg",
       "path": "/en/mehndi-nikah-decoration"
     },
     "/nl/mehndi-nikah-decoratie": {
@@ -123,7 +123,7 @@
       "event": "mehndi",
       "title": "Mehndi & Nikah bloemendecoratie | Maheer Events",
       "description": "Mehndi & Nikah bloemendecoratie in Nederland en Duitsland. Traditie, rijke kleuren en bloemcomposities.",
-      "image": "/photos/mehndi.jpg",
+      "image": "/photos/mehndi-nikah-stage.jpeg",
       "path": "/nl/mehndi-nikah-decoratie"
     },
     "/de/mehndi-nikah-dekoration": {
@@ -132,7 +132,7 @@
       "event": "mehndi",
       "title": "Mehndi & Nikah Blumendekoration | Maheer Events",
       "description": "Mehndi & Nikah Blumendekoration in den Niederlanden und Deutschland. Tradition, reiche Farben und Blumenkompositionen.",
-      "image": "/photos/mehndi.jpg",
+      "image": "/photos/mehndi-nikah-stage.jpeg",
       "path": "/de/mehndi-nikah-dekoration"
     },
     "/en/baby-bridal-shower-styling": {
@@ -141,7 +141,7 @@
       "event": "shower",
       "title": "Baby shower & bridal shower styling | Maheer Events",
       "description": "Baby shower & bridal shower styling in the Netherlands and Germany. Soft palettes and thoughtful details for new beginnings.",
-      "image": "/photos/shower-3d.jpg",
+      "image": "/photos/baby-shower.webp",
       "path": "/en/baby-bridal-shower-styling"
     },
     "/nl/baby-bridalshower-decoratie": {
@@ -150,7 +150,7 @@
       "event": "shower",
       "title": "Babyshower & bridal shower decoratie | Maheer Events",
       "description": "Babyshower & bridal shower decoratie in Nederland en Duitsland. Zachte kleuren en doordachte details voor een nieuw begin.",
-      "image": "/photos/shower-3d.jpg",
+      "image": "/photos/baby-shower.webp",
       "path": "/nl/baby-bridalshower-decoratie"
     },
     "/de/baby-bridal-shower-dekoration": {
@@ -159,7 +159,7 @@
       "event": "shower",
       "title": "Baby Shower & Bridal Shower Dekoration | Maheer Events",
       "description": "Baby Shower & Bridal Shower Dekoration in den Niederlanden und Deutschland. Sanfte Farben und liebevolle Details für einen Neuanfang.",
-      "image": "/photos/shower-3d.jpg",
+      "image": "/photos/baby-shower.webp",
       "path": "/de/baby-bridal-shower-dekoration"
     },
     "/en/corporate-event-styling": {
@@ -168,7 +168,7 @@
       "event": "corporate",
       "title": "Corporate event styling & floral installations | Maheer Events",
       "description": "Corporate event styling & floral installations in the Netherlands and Germany. Distinctive styling for launches, dinners and gatherings.",
-      "image": "/photos/corporate-3d.jpg",
+      "image": "/photos/brand-event-styling.webp",
       "path": "/en/corporate-event-styling"
     },
     "/nl/bedrijfsevent-decoratie": {
@@ -177,7 +177,7 @@
       "event": "corporate",
       "title": "Bedrijfsevent decoratie & bloeminstallaties | Maheer Events",
       "description": "Bedrijfsevent decoratie & bloeminstallaties in Nederland en Duitsland. Onderscheidende styling voor lanceringen, diners en bijeenkomsten.",
-      "image": "/photos/corporate-3d.jpg",
+      "image": "/photos/brand-event-styling.webp",
       "path": "/nl/bedrijfsevent-decoratie"
     },
     "/de/firmenevent-dekoration": {
@@ -186,7 +186,7 @@
       "event": "corporate",
       "title": "Firmenevent Dekoration & Blumeninstallationen | Maheer Events",
       "description": "Firmenevent Dekoration & Blumeninstallationen in den Niederlanden und Deutschland. Unverwechselbares Styling für Launches, Dinner und Events.",
-      "image": "/photos/corporate-3d.jpg",
+      "image": "/photos/brand-event-styling.webp",
       "path": "/de/firmenevent-dekoration"
     },
     "/en/3d-event-design-studio": {

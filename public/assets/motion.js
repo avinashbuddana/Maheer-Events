@@ -3,12 +3,12 @@
  'use strict';
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
  const cfg=JSON.parse($('#siteData').textContent),t=cfg.t;
- const hero=$('.hero-editorial'),toggle=$('#motionToggle'),mq=matchMedia('(prefers-reduced-motion: reduce)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
+ const hero=$('.hero-editorial, .premium-hero'),toggle=$('#motionToggle'),mq=matchMedia('(prefers-reduced-motion: reduce)'),fine=matchMedia('(hover:hover) and (pointer:fine)');
  const root=document.documentElement;
  let paused=mq.matches,bloom=null,heroVisible=true,raf=0,mx=0,my=0,lastPointer={x:0,y:0},userOverride=false;
  function setPaused(on,explicit=false){
    paused=!!on;if(explicit){userOverride=true;root.classList.toggle('motion-opt-in',!paused)}root.classList.toggle('motion-paused',paused);
-   toggle.setAttribute('aria-pressed',String(paused));$('#motionLabel').textContent=paused?t.motionPlay:t.motionPause;toggle.querySelector('.motion-symbol').textContent=paused?'▶':'Ⅱ';
+   if(toggle){toggle.setAttribute('aria-pressed',String(paused));$('#motionLabel').textContent=paused?t.motionPlay:t.motionPause;toggle.querySelector('.motion-symbol').textContent=paused?'▶':'Ⅱ';}
    if(paused){mx=my=0;hero.style.setProperty('--hero-x','0px');hero.style.setProperty('--hero-y','0px');hero.style.setProperty('--hero-scroll','0px');hero.style.setProperty('--near-x','0px');hero.style.setProperty('--near-y','0px');$$('.depth-card').forEach(el=>{el.style.setProperty('--card-x','0deg');el.style.setProperty('--card-y','0deg')});if($('#rotate')?.getAttribute('aria-pressed')==='true')$('#rotate').click()}
    bloom?.pause(paused);if(!paused)queue();
  }
@@ -25,7 +25,7 @@
  hero.addEventListener('pointerleave',()=>{mx=my=0;queue()},{passive:true});
  addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue,{passive:true});
  new IntersectionObserver(es=>{heroVisible=es[0].isIntersecting;heroVisible&&queue()},{threshold:0}).observe(hero);
- toggle.addEventListener('click',()=>setPaused(!paused,true));
+ toggle?.addEventListener('click',()=>setPaused(!paused,true));
  mq.addEventListener?.('change',e=>{if(!userOverride)setPaused(e.matches)});
  setPaused(paused);
  // Perspective cards use explicit pointer-only input, never tilt on touch or keyboard.

@@ -33,11 +33,11 @@ export default function Page_en_engagement_decoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/engagement-3d.jpg"}
-                alt={"Engagement & proposal decoration – 3D design concept"}
+                src={"/photos/engagement-proposal.jpeg"}
+                alt={"Engagement backdrop with pink and white flowers and crystal chandeliers"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D design concept"}</figcaption>
+              <figcaption>{"Engagement decoration"}</figcaption>
             </figure>
           </section>
         </div>

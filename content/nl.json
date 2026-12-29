@@ -120,7 +120,7 @@
       "id": "wedding",
       "name": "Bruiloften",
       "desc": "Ceremoniebogen, elegante dinertafels en prachtige bloemen.",
-      "image": "/photos/wedding-3d.jpg",
+      "image": "/photos/wedding-floral-styling.webp",
       "url": "/nl/bruiloft-decoratie-bloemen",
       "features": [
         "Ceremoniestyling",
@@ -132,7 +132,7 @@
       "id": "engagement",
       "name": "Verlovingen",
       "desc": "Intieme settings voor een onvergetelijke vraag.",
-      "image": "/photos/engagement-3d.jpg",
+      "image": "/photos/engagement-proposal.jpeg",
       "url": "/nl/verloving-decoratie",
       "features": [
         "Aanzoekachtergrond",
@@ -144,7 +144,7 @@
       "id": "birthday",
       "name": "Verjaardagen",
       "desc": "Bijzondere verjaardagen met een verfijnde, persoonlijke touch.",
-      "image": "/photos/birthday-3d.jpg",
+      "image": "/photos/birthday-styling.webp",
       "url": "/nl/verjaardag-decoratie",
       "features": [
         "Opvallende achtergrond",
@@ -156,7 +156,7 @@
       "id": "mehndi",
       "name": "Mehndi & Nikah",
       "desc": "Traditie, rijke kleuren en bloemcomposities.",
-      "image": "/photos/mehndi.jpg",
+      "image": "/photos/mehndi-nikah-stage.jpeg",
       "url": "/nl/mehndi-nikah-decoratie",
       "features": [
         "Podium & schommel",
@@ -168,7 +168,7 @@
       "id": "shower",
       "name": "Baby- & bridalshowers",
       "desc": "Zachte kleuren en doordachte details voor een nieuw begin.",
-      "image": "/photos/shower-3d.jpg",
+      "image": "/photos/baby-shower.webp",
       "url": "/nl/baby-bridalshower-decoratie",
       "features": [
         "Bloemenachtergrond",
@@ -180,7 +180,7 @@
       "id": "corporate",
       "name": "Bedrijfsevents",
       "desc": "Onderscheidende styling voor lanceringen, diners en bijeenkomsten.",
-      "image": "/photos/corporate-3d.jpg",
+      "image": "/photos/brand-event-styling.webp",
       "url": "/nl/bedrijfsevent-decoratie",
       "features": [
         "Merkinstallatie",

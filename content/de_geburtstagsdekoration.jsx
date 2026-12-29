@@ -33,11 +33,11 @@ export default function Page_de_geburtstagsdekoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/photos/birthday-3d.jpg"}
-                alt={"Geburtstagsdekoration & Feststyling – 3D-Designkonzept"}
+                src={"/photos/birthday-styling.webp"}
+                alt={"Geburtstagsfeier mit Ballonbogen und Kuchen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"3D-Designkonzept"}</figcaption>
+              <figcaption>{"Geburtstagsdekoration"}</figcaption>
             </figure>
           </section>
         </div>
