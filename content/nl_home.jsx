@@ -233,104 +233,7 @@ export default function Page_nl_home() {
           </div>
         </section>
         {"\n"}
-        <section className={"bloom-section"} id={"atelier"}>
-          <div className={"shell bloom-layout"}>
-            <div className={"bloom-copy"}>
-              <p className={"eyebrow"}>{"Het bloemenatelier"}</p>
-              <h2>
-                {"Elke bloem, "}
-                <em>{"een expressie."}</em>
-              </h2>
-              <p>
-                {
-                  "Zie een sculpturale roos in drie dimensies opengaan. Ontdek de vorm en bedenk daarna je eigen bloemcompositie in onze virtuele decorstudio."
-                }
-              </p>
-              <a className={"button"} href={"#studio"}>
-                {"Ontwerp jouw event "}
-                <span aria-hidden={"true"}>{"→"}</span>
-              </a>
-            </div>
-            <div className={"bloom-art"} id={"bloomArt"}>
-              <div className={"bloom-stage"}>
-                <div className={"bloom-backdrop"} aria-hidden={"true"}>
-                  <span></span>
-                  <span></span>
-                </div>
-                <img
-                  id={"bloomStill"}
-                  src={"/r/ivory_rose.webp"}
-                  loading={"lazy"}
-                  alt={"Bloemensculptuurstudie"}
-                />
-                <canvas
-                  id={"bloomCanvas"}
-                  tabIndex={"0"}
-                  aria-label={
-                    "Interactieve 3D-bloemensculptuur – Sleep om te verkennen · draai met pijltjestoetsen"
-                  }
-                  hidden={true}
-                ></canvas>
-                <div
-                  className={"bloom-status"}
-                  id={"bloomStatus"}
-                  role={"status"}
-                >
-                  {"3D-sculptuur laden…"}
-                </div>
-                <span className={"bloom-art-caption"} id={"bloomCaption"}>
-                  {"Bloemensculptuurstudie"}
-                </span>
-              </div>
-              <div
-                className={"bloom-controls"}
-                id={"bloomControls"}
-                hidden={true}
-              >
-                <div className={"bloom-range"}>
-                  <label htmlFor={"bloomRange"}>
-                    {"Ontwikkeling van de bloei"}
-                  </label>
-                  <input
-                    id={"bloomRange"}
-                    type={"range"}
-                    min={"0"}
-                    max={"100"}
-                    defaultValue={"100"}
-                    aria-label={"Ontwikkeling van de bloei"}
-                  />
-                </div>
-                <div className={"bloom-buttons"}>
-                  <button
-                    id={"bloomLeft"}
-                    type={"button"}
-                    title={"Draai naar links"}
-                    aria-label={"Draai naar links"}
-                  >
-                    {"←"}
-                  </button>
-                  <button
-                    id={"bloomRight"}
-                    type={"button"}
-                    title={"Draai naar rechts"}
-                    aria-label={"Draai naar rechts"}
-                  >
-                    {"→"}
-                  </button>
-                  <button
-                    id={"bloomReplay"}
-                    type={"button"}
-                    className={"bloom-replay"}
-                    aria-label={"Bloei opnieuw afspelen"}
-                  >
-                    {"⟳ "}
-                    <span>{"Bloei opnieuw afspelen"}</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+
         {"\n"}
         <Studio locale={locale} />
         <section className={"section shell"} id={"gallery"}>
@@ -427,7 +330,7 @@ export default function Page_nl_home() {
           <div className={"shell about-grid"}>
             <figure className={"founder"}>
               <img
-                src={"/img/edit-seated-maroon.jpg"}
+                src={"/img/founder-portrait.webp"}
                 alt={"Maheer Events founder"}
                 loading={"lazy"}
               />

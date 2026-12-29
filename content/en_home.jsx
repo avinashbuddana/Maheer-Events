@@ -231,102 +231,7 @@ export default function Page_en_home() {
           </div>
         </section>
         {"\n"}
-        <section className={"bloom-section"} id={"atelier"}>
-          <div className={"shell bloom-layout"}>
-            <div className={"bloom-copy"}>
-              <p className={"eyebrow"}>{"The floral atelier"}</p>
-              <h2>
-                {"Every bloom, "}
-                <em>{"an expression."}</em>
-              </h2>
-              <p>
-                {
-                  "See a sculptural rose unfold in three dimensions. Explore the form, then imagine your own floral composition in our virtual décor studio."
-                }
-              </p>
-              <a className={"button"} href={"#studio"}>
-                {"Design your event "}
-                <span aria-hidden={"true"}>{"→"}</span>
-              </a>
-            </div>
-            <div className={"bloom-art"} id={"bloomArt"}>
-              <div className={"bloom-stage"}>
-                <div className={"bloom-backdrop"} aria-hidden={"true"}>
-                  <span></span>
-                  <span></span>
-                </div>
-                <img
-                  id={"bloomStill"}
-                  src={"/r/ivory_rose.webp"}
-                  loading={"lazy"}
-                  alt={"Floral sculpture study"}
-                />
-                <canvas
-                  id={"bloomCanvas"}
-                  tabIndex={"0"}
-                  aria-label={
-                    "Interactive 3D floral sculpture – Drag to explore · arrow keys rotate"
-                  }
-                  hidden={true}
-                ></canvas>
-                <div
-                  className={"bloom-status"}
-                  id={"bloomStatus"}
-                  role={"status"}
-                >
-                  {"Preparing 3D sculpture…"}
-                </div>
-                <span className={"bloom-art-caption"} id={"bloomCaption"}>
-                  {"Floral sculpture study"}
-                </span>
-              </div>
-              <div
-                className={"bloom-controls"}
-                id={"bloomControls"}
-                hidden={true}
-              >
-                <div className={"bloom-range"}>
-                  <label htmlFor={"bloomRange"}>{"Bloom development"}</label>
-                  <input
-                    id={"bloomRange"}
-                    type={"range"}
-                    min={"0"}
-                    max={"100"}
-                    defaultValue={"100"}
-                    aria-label={"Bloom development"}
-                  />
-                </div>
-                <div className={"bloom-buttons"}>
-                  <button
-                    id={"bloomLeft"}
-                    type={"button"}
-                    title={"Rotate left"}
-                    aria-label={"Rotate left"}
-                  >
-                    {"←"}
-                  </button>
-                  <button
-                    id={"bloomRight"}
-                    type={"button"}
-                    title={"Rotate right"}
-                    aria-label={"Rotate right"}
-                  >
-                    {"→"}
-                  </button>
-                  <button
-                    id={"bloomReplay"}
-                    type={"button"}
-                    className={"bloom-replay"}
-                    aria-label={"Replay bloom"}
-                  >
-                    {"⟳ "}
-                    <span>{"Replay bloom"}</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+
         {"\n"}
         <Studio locale={locale} />
         <section className={"section shell"} id={"gallery"}>
@@ -425,7 +330,7 @@ export default function Page_en_home() {
           <div className={"shell about-grid"}>
             <figure className={"founder"}>
               <img
-                src={"/img/edit-seated-maroon.jpg"}
+                src={"/img/founder-portrait.webp"}
                 alt={"Maheer Events founder"}
                 loading={"lazy"}
               />
