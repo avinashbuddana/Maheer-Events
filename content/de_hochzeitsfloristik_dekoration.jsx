@@ -33,11 +33,11 @@ export default function Page_de_hochzeitsfloristik_dekoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/r/orangery.jpg"}
-                alt={"Hochzeitsfloristik & Hochzeitsdekoration – Konzeptstudie"}
+                src={"/photos/wedding-3d.jpg"}
+                alt={"Hochzeitsfloristik & Hochzeitsdekoration – 3D-Designkonzept"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Konzeptstudie"}</figcaption>
+              <figcaption>{"3D-Designkonzept"}</figcaption>
             </figure>
           </section>
         </div>

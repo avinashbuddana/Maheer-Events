@@ -31,13 +31,13 @@ export default function Page_nl_mehndi_nikah_decoratie() {
                 {"Aanvragen →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_chandelier.webp"}
-                alt={"Mehndi & Nikah bloemendecoratie – Conceptstudie"}
+                src={"/photos/mehndi.jpg"}
+                alt={"Mehndi & Nikah bloemendecoratie – Decoratie-inspiratie"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"Decoratie-inspiratie"}</figcaption>
             </figure>
           </section>
         </div>

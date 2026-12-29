@@ -33,11 +33,11 @@ export default function Page_en_baby_bridal_shower_styling() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/img/detail-table.jpg"}
-                alt={"Baby shower & bridal shower styling – Concept study"}
+                src={"/photos/shower-3d.jpg"}
+                alt={"Baby shower & bridal shower styling – 3D design concept"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Concept study"}</figcaption>
+              <figcaption>{"3D design concept"}</figcaption>
             </figure>
           </section>
         </div>

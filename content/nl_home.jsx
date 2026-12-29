@@ -123,7 +123,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Bruiloften"}
               >
                 <img
-                  src={"/r/orangery.jpg"}
+                  src={"/photos/wedding-3d.jpg"}
                   alt={"Bruiloften"}
                   loading={"lazy"}
                 />
@@ -156,7 +156,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Verlovingen"}
               >
                 <img
-                  src={"/img/detail-arch.jpg"}
+                  src={"/photos/engagement-3d.jpg"}
                   alt={"Verlovingen"}
                   loading={"lazy"}
                 />
@@ -184,7 +184,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Verjaardagen"}
               >
                 <img
-                  src={"/r/wedding_table.jpg"}
+                  src={"/photos/birthday-3d.jpg"}
                   alt={"Verjaardagen"}
                   loading={"lazy"}
                 />
@@ -211,12 +211,12 @@ export default function Page_nl_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/nl/mehndi-nikah-decoratie"}
                 aria-label={"Ontdek de styling – Mehndi & Nikah"}
               >
                 <img
-                  src={"/r/floral_chandelier.webp"}
+                  src={"/photos/mehndi.jpg"}
                   alt={"Mehndi & Nikah"}
                   loading={"lazy"}
                 />
@@ -244,7 +244,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Baby- & bridalshowers"}
               >
                 <img
-                  src={"/img/detail-table.jpg"}
+                  src={"/photos/shower-3d.jpg"}
                   alt={"Baby- & bridalshowers"}
                   loading={"lazy"}
                 />
@@ -274,12 +274,12 @@ export default function Page_nl_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/nl/bedrijfsevent-decoratie"}
                 aria-label={"Ontdek de styling – Bedrijfsevents"}
               >
                 <img
-                  src={"/r/floral_arch.webp"}
+                  src={"/photos/corporate-3d.jpg"}
                   alt={"Bedrijfsevents"}
                   loading={"lazy"}
                 />
@@ -421,7 +421,7 @@ export default function Page_nl_home() {
             </div>
             <p>
               {
-                "Een verzameling bloemconcepten, texturen en lichtideeën voor jouw eigen viering."
+                "Achtergronden, rozen, kroonluchters en handgemaakte details als inspiratie voor jouw eigen viering."
               }
             </p>
           </div>
@@ -429,74 +429,74 @@ export default function Page_nl_home() {
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-arch.jpg"}
-              data-caption={"Bloemenboog"}
-              aria-label={"Bekijk afbeelding – Bloemenboog"}
+              data-image={"/photos/neon.jpg"}
+              data-caption={"Boog met neontekst"}
+              aria-label={"Bekijk afbeelding – Boog met neontekst"}
             >
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Bloemenboog"}
+                src={"/photos/neon.jpg"}
+                alt={"Boog met neontekst"}
                 loading={"lazy"}
               />
               <span>
-                {"Bloemenboog "}
+                {"Boog met neontekst "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/orangery.jpg"}
-              data-caption={"De Oranjerie"}
-              aria-label={"Bekijk afbeelding – De Oranjerie"}
+              data-image={"/photos/mehndi-detail.jpg"}
+              data-caption={"Mehndi-slingers"}
+              aria-label={"Bekijk afbeelding – Mehndi-slingers"}
             >
               <img
-                src={"/r/orangery.jpg"}
-                alt={"De Oranjerie"}
+                src={"/photos/mehndi-detail.jpg"}
+                alt={"Mehndi-slingers"}
                 loading={"lazy"}
               />
               <span>
-                {"De Oranjerie "}
+                {"Mehndi-slingers "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-table.jpg"}
-              data-caption={"Tafel bij kaarslicht"}
-              aria-label={"Bekijk afbeelding – Tafel bij kaarslicht"}
+              data-image={"/photos/bloom.jpg"}
+              data-caption={"Rozen in bloei"}
+              aria-label={"Bekijk afbeelding – Rozen in bloei"}
             >
               <img
-                src={"/img/detail-table.jpg"}
-                alt={"Tafel bij kaarslicht"}
+                src={"/photos/bloom.jpg"}
+                alt={"Rozen in bloei"}
                 loading={"lazy"}
               />
               <span>
-                {"Tafel bij kaarslicht "}
+                {"Rozen in bloei "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/wedding_table.jpg"}
-              data-caption={"Ivoorkleurige tafel"}
-              aria-label={"Bekijk afbeelding – Ivoorkleurige tafel"}
+              data-image={"/photos/chandelier.jpg"}
+              data-caption={"Kristallen kroonluchter"}
+              aria-label={"Bekijk afbeelding – Kristallen kroonluchter"}
             >
               <img
-                src={"/r/wedding_table.jpg"}
-                alt={"Ivoorkleurige tafel"}
+                src={"/photos/chandelier.jpg"}
+                alt={"Kristallen kroonluchter"}
                 loading={"lazy"}
               />
               <span>
-                {"Ivoorkleurige tafel "}
+                {"Kristallen kroonluchter "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
           </div>
           <p className={"gallery-note"}>
-            {"Concept- en inspiratiebeelden; geen afgerond klantenportfolio."}
+            {"Inspiratiefoto’s, deels met toegevoegde lichteffecten; het ontwerp voor jullie feest wordt persoonlijk gemaakt."}
           </p>
         </section>
         {"\n"}

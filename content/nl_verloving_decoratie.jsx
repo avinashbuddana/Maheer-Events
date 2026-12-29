@@ -33,11 +33,11 @@ export default function Page_nl_verloving_decoratie() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Verloving & aanzoek decoratie – Conceptstudie"}
+                src={"/photos/engagement-3d.jpg"}
+                alt={"Verloving & aanzoek decoratie – 3D-ontwerpconcept"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"3D-ontwerpconcept"}</figcaption>
             </figure>
           </section>
         </div>

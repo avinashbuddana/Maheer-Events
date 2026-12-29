@@ -33,11 +33,11 @@ export default function Page_nl_bruiloft_decoratie_bloemen() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/r/orangery.jpg"}
-                alt={"Bruiloft decoratie & bloemenstyling – Conceptstudie"}
+                src={"/photos/wedding-3d.jpg"}
+                alt={"Bruiloft decoratie & bloemenstyling – 3D-ontwerpconcept"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"3D-ontwerpconcept"}</figcaption>
             </figure>
           </section>
         </div>

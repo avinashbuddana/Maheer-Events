@@ -123,7 +123,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Weddings"}
               >
                 <img
-                  src={"/r/orangery.jpg"}
+                  src={"/photos/wedding-3d.jpg"}
                   alt={"Weddings"}
                   loading={"lazy"}
                 />
@@ -155,7 +155,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Engagements"}
               >
                 <img
-                  src={"/img/detail-arch.jpg"}
+                  src={"/photos/engagement-3d.jpg"}
                   alt={"Engagements"}
                   loading={"lazy"}
                 />
@@ -183,7 +183,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Birthdays"}
               >
                 <img
-                  src={"/r/wedding_table.jpg"}
+                  src={"/photos/birthday-3d.jpg"}
                   alt={"Birthdays"}
                   loading={"lazy"}
                 />
@@ -208,12 +208,12 @@ export default function Page_en_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/en/mehndi-nikah-decoration"}
                 aria-label={"Discover styling – Mehndi & Nikah"}
               >
                 <img
-                  src={"/r/floral_chandelier.webp"}
+                  src={"/photos/mehndi.jpg"}
                   alt={"Mehndi & Nikah"}
                   loading={"lazy"}
                 />
@@ -244,7 +244,7 @@ export default function Page_en_home() {
                 aria-label={"Discover styling – Baby & bridal showers"}
               >
                 <img
-                  src={"/img/detail-table.jpg"}
+                  src={"/photos/shower-3d.jpg"}
                   alt={"Baby & bridal showers"}
                   loading={"lazy"}
                 />
@@ -274,12 +274,12 @@ export default function Page_en_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/en/corporate-event-styling"}
                 aria-label={"Discover styling – Brand events"}
               >
                 <img
-                  src={"/r/floral_arch.webp"}
+                  src={"/photos/corporate-3d.jpg"}
                   alt={"Brand events"}
                   loading={"lazy"}
                 />
@@ -417,7 +417,7 @@ export default function Page_en_home() {
             </div>
             <p>
               {
-                "A collection of floral studies, textures and lighting ideas to inspire your own celebration."
+                "Backdrops, roses, chandeliers and handmade details to inspire your own celebration."
               }
             </p>
           </div>
@@ -425,75 +425,75 @@ export default function Page_en_home() {
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-arch.jpg"}
-              data-caption={"Floral arch"}
-              aria-label={"View image – Floral arch"}
+              data-image={"/photos/neon.jpg"}
+              data-caption={"Neon arch"}
+              aria-label={"View image – Neon arch"}
             >
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Floral arch"}
+                src={"/photos/neon.jpg"}
+                alt={"Neon arch"}
                 loading={"lazy"}
               />
               <span>
-                {"Floral arch "}
+                {"Neon arch "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/orangery.jpg"}
-              data-caption={"The Orangery"}
-              aria-label={"View image – The Orangery"}
+              data-image={"/photos/mehndi-detail.jpg"}
+              data-caption={"Mehndi garlands"}
+              aria-label={"View image – Mehndi garlands"}
             >
               <img
-                src={"/r/orangery.jpg"}
-                alt={"The Orangery"}
+                src={"/photos/mehndi-detail.jpg"}
+                alt={"Mehndi garlands"}
                 loading={"lazy"}
               />
               <span>
-                {"The Orangery "}
+                {"Mehndi garlands "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-table.jpg"}
-              data-caption={"Candlelit table"}
-              aria-label={"View image – Candlelit table"}
+              data-image={"/photos/bloom.jpg"}
+              data-caption={"Roses in bloom"}
+              aria-label={"View image – Roses in bloom"}
             >
               <img
-                src={"/img/detail-table.jpg"}
-                alt={"Candlelit table"}
+                src={"/photos/bloom.jpg"}
+                alt={"Roses in bloom"}
                 loading={"lazy"}
               />
               <span>
-                {"Candlelit table "}
+                {"Roses in bloom "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/wedding_table.jpg"}
-              data-caption={"Ivory tablescape"}
-              aria-label={"View image – Ivory tablescape"}
+              data-image={"/photos/chandelier.jpg"}
+              data-caption={"Crystal chandelier"}
+              aria-label={"View image – Crystal chandelier"}
             >
               <img
-                src={"/r/wedding_table.jpg"}
-                alt={"Ivory tablescape"}
+                src={"/photos/chandelier.jpg"}
+                alt={"Crystal chandelier"}
                 loading={"lazy"}
               />
               <span>
-                {"Ivory tablescape "}
+                {"Crystal chandelier "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
           </div>
           <p className={"gallery-note"}>
             {
-              "Concept and inspiration imagery; not a completed client portfolio."
+              "Inspiration photos, some with added light effects; the design for your celebration is created individually."
             }
           </p>
         </section>
