@@ -33,15 +33,21 @@ export default function Page_nl_baby_bridalshower_decoratie() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/img/detail-table.jpg"}
-                alt={"Babyshower & bridal shower decoratie – Conceptstudie"}
+                src={"/photos/baby-shower.webp"}
+                alt={"Babyshower met pastelballonnen, bloemen en een bank"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"Babyshower decoratie"}</figcaption>
             </figure>
           </section>
         </div>
         {"\n"}
+        <section className={"shell shower-gallery"}>
+          <figure>
+            <img src={"/photos/bridal-shower.webp"} alt={"Bridal shower met roze bloemen en verlichte achtergrond"} loading={"lazy"} />
+            <figcaption>{"Bridal shower decoratie"}</figcaption>
+          </figure>
+        </section>
         <section className={"detail-intro"}>
           <div className={"shell detail-intro-grid"}>
             <div>

@@ -33,11 +33,11 @@ export default function Page_nl_verjaardag_decoratie() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/r/wedding_table.jpg"}
-                alt={"Verjaardag decoratie & feeststyling – Conceptstudie"}
+                src={"/photos/birthday-styling.webp"}
+                alt={"Verjaardagsfeest met ballonnenboog en taart"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"Verjaardagsdecoratie"}</figcaption>
             </figure>
           </section>
         </div>

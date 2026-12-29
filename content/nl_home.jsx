@@ -1,3 +1,4 @@
+import HeroSection from "../components/hero/HeroSection";
 import { Header, Footer, HomeFAQ } from "../components/Shell.jsx";
 import Studio from "../components/Studio.jsx";
 import ContactForm from "../components/ContactForm.jsx";
@@ -12,85 +13,7 @@ export default function Page_nl_home() {
       <Header locale={locale} event={event} />
       <main id={"main"}>
         {"\n"}
-        <section className={"hero hero-editorial"}>
-          <figure className={"hero-media"}>
-            <picture>
-              <source
-                media={"(max-width:600px)"}
-                srcSet={"/img/hero-mobile.webp"}
-              />
-              <source srcSet={"/img/hero-editorial.webp"} type={"image/webp"} />
-              <img
-                className={"hero-photo"}
-                src={"/img/hero-editorial.jpg"}
-                alt={
-                  "Concept van een bruiloftstafel bij kaarslicht met ivoorkleurige en bordeauxrode bloemen in een historisch landhuis"
-                }
-                fetchPriority={"high"}
-                width={"1672"}
-                height={"941"}
-              />
-            </picture>
-            <figcaption>{"Floraal conceptbeeld"}</figcaption>
-          </figure>
-          <div className={"hero-depth"} aria-hidden={"true"}>
-            <div className={"hero-petal-layer hero-petal-one"}>
-              <img src={"/r/petal1.webp"} alt={""} />
-            </div>
-            <div className={"hero-petal-layer hero-petal-two"}>
-              <img src={"/r/petal2.webp"} alt={""} />
-            </div>
-            <div className={"hero-petal-layer hero-petal-three"}>
-              <img src={"/r/petal0.webp"} alt={""} />
-            </div>
-          </div>
-          <div className={"hero-scrim"}></div>
-          <div className={"hero-copy"}>
-            <div className={"hero-inner"}>
-              <p className={"eyebrow"}>
-                {"Bloemendesign & bijzondere vieringen"}
-              </p>
-              <h1>
-                {"Eventstyling"}
-                <br />
-                <em>{"met gevoel."}</em>
-              </h1>
-              <p className={"hero-desc"}>
-                {
-                  "Bruiloftsbloemen, bloeminstallaties en persoonlijke vieringen in Nederland en Duitsland."
-                }
-              </p>
-              <div className={"hero-actions"}>
-                <a className={"button"} href={"#contact"}>
-                  {"Plan jouw evenement "}
-                  <span aria-hidden={"true"}>{"→"}</span>
-                </a>
-                <a className={"textlink"} href={"#events"}>
-                  {"Ontdek de styling "}
-                  <span aria-hidden={"true"}>{"↓"}</span>
-                </a>
-              </div>
-            </div>
-            <div className={"hero-base"}>
-              <span>{"Nederland & Duitsland"}</span>
-              <a href={"#atelier"}>
-                {"Ontdek het 3D-atelier "}
-                <span aria-hidden={"true"}>{"→"}</span>
-              </a>
-              <button
-                type={"button"}
-                className={"motion-toggle"}
-                id={"motionToggle"}
-                aria-pressed={"false"}
-              >
-                <span className={"motion-symbol"} aria-hidden={"true"}>
-                  {"Ⅱ"}
-                </span>{" "}
-                <span id={"motionLabel"}>{"Animatie pauzeren"}</span>
-              </button>
-            </div>
-          </div>
-        </section>
+        <HeroSection locale="nl" />
         {"\n"}
         <div className={"experience-line"}>
           <a href={"/nl/bruiloft-decoratie-bloemen"}>{"Bruiloften"}</a>
@@ -123,7 +46,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Bruiloften"}
               >
                 <img
-                  src={"/r/orangery.jpg"}
+                  src={"/photos/wedding-floral-styling.webp"}
                   alt={"Bruiloften"}
                   loading={"lazy"}
                 />
@@ -156,7 +79,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Verlovingen"}
               >
                 <img
-                  src={"/img/detail-arch.jpg"}
+                  src={"/photos/engagement-proposal.jpeg"}
                   alt={"Verlovingen"}
                   loading={"lazy"}
                 />
@@ -184,7 +107,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Verjaardagen"}
               >
                 <img
-                  src={"/r/wedding_table.jpg"}
+                  src={"/photos/birthday-styling.webp"}
                   alt={"Verjaardagen"}
                   loading={"lazy"}
                 />
@@ -211,12 +134,12 @@ export default function Page_nl_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/nl/mehndi-nikah-decoratie"}
                 aria-label={"Ontdek de styling – Mehndi & Nikah"}
               >
                 <img
-                  src={"/r/floral_chandelier.webp"}
+                  src={"/photos/mehndi-nikah-stage.jpeg"}
                   alt={"Mehndi & Nikah"}
                   loading={"lazy"}
                 />
@@ -244,7 +167,7 @@ export default function Page_nl_home() {
                 aria-label={"Ontdek de styling – Baby- & bridalshowers"}
               >
                 <img
-                  src={"/img/detail-table.jpg"}
+                  src={"/photos/baby-shower.webp"}
                   alt={"Baby- & bridalshowers"}
                   loading={"lazy"}
                 />
@@ -274,12 +197,12 @@ export default function Page_nl_home() {
             </article>
             <article className={"service"}>
               <a
-                className={"service-image render"}
+                className={"service-image"}
                 href={"/nl/bedrijfsevent-decoratie"}
                 aria-label={"Ontdek de styling – Bedrijfsevents"}
               >
                 <img
-                  src={"/r/floral_arch.webp"}
+                  src={"/photos/brand-event-styling.webp"}
                   alt={"Bedrijfsevents"}
                   loading={"lazy"}
                 />
@@ -310,104 +233,7 @@ export default function Page_nl_home() {
           </div>
         </section>
         {"\n"}
-        <section className={"bloom-section"} id={"atelier"}>
-          <div className={"shell bloom-layout"}>
-            <div className={"bloom-copy"}>
-              <p className={"eyebrow"}>{"Het bloemenatelier"}</p>
-              <h2>
-                {"Elke bloem, "}
-                <em>{"een expressie."}</em>
-              </h2>
-              <p>
-                {
-                  "Zie een sculpturale roos in drie dimensies opengaan. Ontdek de vorm en bedenk daarna je eigen bloemcompositie in onze virtuele decorstudio."
-                }
-              </p>
-              <a className={"button"} href={"#studio"}>
-                {"Ontwerp jouw event "}
-                <span aria-hidden={"true"}>{"→"}</span>
-              </a>
-            </div>
-            <div className={"bloom-art"} id={"bloomArt"}>
-              <div className={"bloom-stage"}>
-                <div className={"bloom-backdrop"} aria-hidden={"true"}>
-                  <span></span>
-                  <span></span>
-                </div>
-                <img
-                  id={"bloomStill"}
-                  src={"/r/ivory_rose.webp"}
-                  loading={"lazy"}
-                  alt={"Bloemensculptuurstudie"}
-                />
-                <canvas
-                  id={"bloomCanvas"}
-                  tabIndex={"0"}
-                  aria-label={
-                    "Interactieve 3D-bloemensculptuur – Sleep om te verkennen · draai met pijltjestoetsen"
-                  }
-                  hidden={true}
-                ></canvas>
-                <div
-                  className={"bloom-status"}
-                  id={"bloomStatus"}
-                  role={"status"}
-                >
-                  {"3D-sculptuur laden…"}
-                </div>
-                <span className={"bloom-art-caption"} id={"bloomCaption"}>
-                  {"Bloemensculptuurstudie"}
-                </span>
-              </div>
-              <div
-                className={"bloom-controls"}
-                id={"bloomControls"}
-                hidden={true}
-              >
-                <div className={"bloom-range"}>
-                  <label htmlFor={"bloomRange"}>
-                    {"Ontwikkeling van de bloei"}
-                  </label>
-                  <input
-                    id={"bloomRange"}
-                    type={"range"}
-                    min={"0"}
-                    max={"100"}
-                    defaultValue={"100"}
-                    aria-label={"Ontwikkeling van de bloei"}
-                  />
-                </div>
-                <div className={"bloom-buttons"}>
-                  <button
-                    id={"bloomLeft"}
-                    type={"button"}
-                    title={"Draai naar links"}
-                    aria-label={"Draai naar links"}
-                  >
-                    {"←"}
-                  </button>
-                  <button
-                    id={"bloomRight"}
-                    type={"button"}
-                    title={"Draai naar rechts"}
-                    aria-label={"Draai naar rechts"}
-                  >
-                    {"→"}
-                  </button>
-                  <button
-                    id={"bloomReplay"}
-                    type={"button"}
-                    className={"bloom-replay"}
-                    aria-label={"Bloei opnieuw afspelen"}
-                  >
-                    {"⟳ "}
-                    <span>{"Bloei opnieuw afspelen"}</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+
         {"\n"}
         <Studio locale={locale} />
         <section className={"section shell"} id={"gallery"}>
@@ -421,7 +247,7 @@ export default function Page_nl_home() {
             </div>
             <p>
               {
-                "Een verzameling bloemconcepten, texturen en lichtideeën voor jouw eigen viering."
+                "Achtergronden, rozen, kroonluchters en handgemaakte details als inspiratie voor jouw eigen viering."
               }
             </p>
           </div>
@@ -429,74 +255,74 @@ export default function Page_nl_home() {
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-arch.jpg"}
-              data-caption={"Bloemenboog"}
-              aria-label={"Bekijk afbeelding – Bloemenboog"}
+              data-image={"/photos/neon.jpg"}
+              data-caption={"Boog met neontekst"}
+              aria-label={"Bekijk afbeelding – Boog met neontekst"}
             >
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Bloemenboog"}
+                src={"/photos/neon.jpg"}
+                alt={"Boog met neontekst"}
                 loading={"lazy"}
               />
               <span>
-                {"Bloemenboog "}
+                {"Boog met neontekst "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/orangery.jpg"}
-              data-caption={"De Oranjerie"}
-              aria-label={"Bekijk afbeelding – De Oranjerie"}
+              data-image={"/photos/mehndi-detail.jpg"}
+              data-caption={"Mehndi-slingers"}
+              aria-label={"Bekijk afbeelding – Mehndi-slingers"}
             >
               <img
-                src={"/r/orangery.jpg"}
-                alt={"De Oranjerie"}
+                src={"/photos/mehndi-detail.jpg"}
+                alt={"Mehndi-slingers"}
                 loading={"lazy"}
               />
               <span>
-                {"De Oranjerie "}
+                {"Mehndi-slingers "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/img/detail-table.jpg"}
-              data-caption={"Tafel bij kaarslicht"}
-              aria-label={"Bekijk afbeelding – Tafel bij kaarslicht"}
+              data-image={"/photos/bloom.jpg"}
+              data-caption={"Rozen in bloei"}
+              aria-label={"Bekijk afbeelding – Rozen in bloei"}
             >
               <img
-                src={"/img/detail-table.jpg"}
-                alt={"Tafel bij kaarslicht"}
+                src={"/photos/bloom.jpg"}
+                alt={"Rozen in bloei"}
                 loading={"lazy"}
               />
               <span>
-                {"Tafel bij kaarslicht "}
+                {"Rozen in bloei "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
             <button
               type={"button"}
               className={"gallery-item"}
-              data-image={"/r/wedding_table.jpg"}
-              data-caption={"Ivoorkleurige tafel"}
-              aria-label={"Bekijk afbeelding – Ivoorkleurige tafel"}
+              data-image={"/photos/chandelier.jpg"}
+              data-caption={"Kristallen kroonluchter"}
+              aria-label={"Bekijk afbeelding – Kristallen kroonluchter"}
             >
               <img
-                src={"/r/wedding_table.jpg"}
-                alt={"Ivoorkleurige tafel"}
+                src={"/photos/chandelier.jpg"}
+                alt={"Kristallen kroonluchter"}
                 loading={"lazy"}
               />
               <span>
-                {"Ivoorkleurige tafel "}
+                {"Kristallen kroonluchter "}
                 <span aria-hidden={"true"}>{"→"}</span>
               </span>
             </button>
           </div>
           <p className={"gallery-note"}>
-            {"Concept- en inspiratiebeelden; geen afgerond klantenportfolio."}
+            {"Inspiratiefoto’s, deels met toegevoegde lichteffecten; het ontwerp voor jullie feest wordt persoonlijk gemaakt."}
           </p>
         </section>
         {"\n"}
@@ -504,7 +330,7 @@ export default function Page_nl_home() {
           <div className={"shell about-grid"}>
             <figure className={"founder"}>
               <img
-                src={"/img/edit-seated-maroon.jpg"}
+                src={"/img/founder-portrait.webp"}
                 alt={"Maheer Events founder"}
                 loading={"lazy"}
               />

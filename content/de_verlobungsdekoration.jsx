@@ -33,11 +33,11 @@ export default function Page_de_verlobungsdekoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Verlobungsdekoration & Heiratsantrag – Konzeptstudie"}
+                src={"/photos/engagement-proposal.jpeg"}
+                alt={"Verlobungsdekoration mit rosa und weißen Blumen und Kristallleuchtern"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Konzeptstudie"}</figcaption>
+              <figcaption>{"Verlobungsdekoration"}</figcaption>
             </figure>
           </section>
         </div>

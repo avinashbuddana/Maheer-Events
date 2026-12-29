@@ -7,7 +7,7 @@ A native Next.js App Router migration of the client-approved Maheer Events V3 we
 **Requirements:** Node.js 20.9 or later (Node.js 24 recommended), npm.
 
 ```bash
-npm ci
+npm install
 cp .env.example .env.local
 npm run dev
 ```
@@ -116,3 +116,16 @@ npm run test:integration
 The SMTP integration test creates a temporary, local authenticated TLS SMTP sink (requires openssl), runs the actual Next.js server, verifies the recipient, Reply-To and message, and confirms invalid inputs are rejected. It never sends email to a real external address. Build with production SITE_URL to verify SEO and use a staging SITE_NOINDEX setting for review deployments.
 
 See docs/TEST_REPORT.md for completed verification.
+# Interactive 3D homepage hero
+
+The homepage uses `components/hero/HeroSection.tsx` and the locally bundled Three.js renderer in `public/assets/hero-scene.js`. CSS handles the entrance animation. No additional runtime packages are required. The SVG fallback appears when WebGL is unavailable or reduced motion is enabled.
+
+## Add a theme
+
+Add its copy and ID in `components/hero/themes.ts`, update the switcher, and add its geometry and animation to `public/assets/hero-scene.js`. Add a matching illustration in `SceneFallback.tsx`.
+
+## React Three Fiber version and GLB models
+
+The optional React Three Fiber scene components are in `components/hero/r3f/` and are excluded from the active build. They require `three`, `@react-three/fiber`, `@react-three/drei` and their TypeScript types. Install compatible versions before wiring `r3f/Scene3D.tsx` into the hero. Remove the directory from the TypeScript exclusion when enabling it.
+
+To replace placeholder geometry in the Fiber version, place a model in `public/models/`, import `useGLTF` from Drei and render `<primitive object={useGLTF("/models/wedding.glb").scene} />` in the relevant scene. Center and scale the model to fit the stage.

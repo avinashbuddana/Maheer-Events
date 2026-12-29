@@ -33,11 +33,11 @@ export default function Page_en_wedding_floral_design() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/r/orangery.jpg"}
-                alt={"Wedding flowers & event styling – Concept study"}
+                src={"/photos/wedding-floral-styling.webp"}
+                alt={"Wedding stage with floral arch and gold seating"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Concept study"}</figcaption>
+              <figcaption>{"Wedding floral styling"}</figcaption>
             </figure>
           </section>
         </div>

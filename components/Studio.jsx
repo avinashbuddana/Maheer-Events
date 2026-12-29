@@ -106,7 +106,7 @@ export default function Studio({ locale }) {
                 aria-label={t.preview + " – " + t.drag}
               ></canvas>
               <div id="fallback" hidden>
-                <img src="/r/orangery.jpg" alt={t.fallbackPhoto} loading="lazy" />
+                <img src="/photos/wedding-floral-styling.webp" alt={t.fallbackPhoto} loading="lazy" />
                 <span>{t.fallback}</span>
               </div>
               <div className="viewer-tools">

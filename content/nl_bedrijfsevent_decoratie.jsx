@@ -31,15 +31,13 @@ export default function Page_nl_bedrijfsevent_decoratie() {
                 {"Aanvragen →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_arch.webp"}
-                alt={
-                  "Bedrijfsevent decoratie & bloeminstallaties – Conceptstudie"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Bedrijfseventpodium met verlichte bogen en bloemen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"Bedrijfsevent decoratie"}</figcaption>
             </figure>
           </section>
         </div>

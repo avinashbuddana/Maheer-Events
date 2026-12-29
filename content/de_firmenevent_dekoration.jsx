@@ -31,15 +31,13 @@ export default function Page_de_firmenevent_dekoration() {
                 {"Anfragen →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_arch.webp"}
-                alt={
-                  "Firmenevent Dekoration & Blumeninstallationen – Konzeptstudie"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Firmenevent-Bühne mit beleuchteten Bögen und Blumen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Konzeptstudie"}</figcaption>
+              <figcaption>{"Firmenevent Dekoration"}</figcaption>
             </figure>
           </section>
         </div>

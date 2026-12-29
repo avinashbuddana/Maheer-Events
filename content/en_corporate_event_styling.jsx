@@ -31,15 +31,13 @@ export default function Page_en_corporate_event_styling() {
                 {"Enquire →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_arch.webp"}
-                alt={
-                  "Corporate event styling & floral installations – Concept study"
-                }
+                src={"/photos/brand-event-styling.webp"}
+                alt={"Brand event stage with illuminated arches and floral arrangements"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Concept study"}</figcaption>
+              <figcaption>{"Brand event styling"}</figcaption>
             </figure>
           </section>
         </div>

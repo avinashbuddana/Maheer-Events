@@ -31,13 +31,13 @@ export default function Page_de_mehndi_nikah_dekoration() {
                 {"Anfragen →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_chandelier.webp"}
-                alt={"Mehndi & Nikah Blumendekoration – Konzeptstudie"}
+                src={"/photos/mehndi-nikah-stage.jpeg"}
+                alt={"Mehndi- und Nikah-Bühne mit goldenen Stühlen, Blumen und einem dekorativen Bogen"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Konzeptstudie"}</figcaption>
+              <figcaption>{"Mehndi- und Nikah-Bühne"}</figcaption>
             </figure>
           </section>
         </div>

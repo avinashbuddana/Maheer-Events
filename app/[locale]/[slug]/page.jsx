@@ -35,7 +35,7 @@ export async function generateMetadata({ params }) {
         path,
         title: c.title + " | Maheer Events",
         description: c.description,
-        image: "/img/hero-editorial.jpg",
+        image: "/photos/wedding-3d.jpg",
       },
       kind,
     );

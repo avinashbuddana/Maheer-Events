@@ -33,11 +33,11 @@ export default function Page_en_engagement_decoration() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/img/detail-arch.jpg"}
-                alt={"Engagement & proposal decoration – Concept study"}
+                src={"/photos/engagement-proposal.jpeg"}
+                alt={"Engagement backdrop with pink and white flowers and crystal chandeliers"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Concept study"}</figcaption>
+              <figcaption>{"Engagement decoration"}</figcaption>
             </figure>
           </section>
         </div>

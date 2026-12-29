@@ -33,13 +33,11 @@ export default function Page_en_birthday_event_styling() {
             </div>
             <figure className={"detail-photo "}>
               <img
-                src={"/r/wedding_table.jpg"}
-                alt={
-                  "Birthday decoration & celebration styling – Concept study"
-                }
+                src={"/photos/birthday-styling.webp"}
+                alt={"Birthday celebration with balloon arch and cake"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Concept study"}</figcaption>
+              <figcaption>{"Birthday styling"}</figcaption>
             </figure>
           </section>
         </div>

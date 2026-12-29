@@ -31,13 +31,13 @@ export default function Page_nl_mehndi_nikah_decoratie() {
                 {"Aanvragen →"}
               </a>
             </div>
-            <figure className={"detail-photo render"}>
+            <figure className={"detail-photo"}>
               <img
-                src={"/r/floral_chandelier.webp"}
-                alt={"Mehndi & Nikah bloemendecoratie – Conceptstudie"}
+                src={"/photos/mehndi-nikah-stage.jpeg"}
+                alt={"Mehndi- en Nikah-podium met gouden stoelen, bloemen en een boogvormige achtergrond"}
                 fetchPriority={"high"}
               />
-              <figcaption>{"Conceptstudie"}</figcaption>
+              <figcaption>{"Mehndi- en Nikah-podium"}</figcaption>
             </figure>
           </section>
         </div>

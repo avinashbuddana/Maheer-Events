@@ -204,3 +204,16 @@ html.motion-paused .motion-enter{animation:none!important;opacity:1;transform:no
 @media(max-width:900px){.footer-grid nav{row-gap:0}.footer-grid{gap:14px}.footer-loc p{margin:0}}
 /* The region is already named in the hero text, so phones drop the duplicate to keep this row on one line. */
 @media(max-width:700px){.hero-editorial .hero-base>span{display:none}.hero-editorial .hero-base{bottom:36px}.hero-editorial .hero-base>a{border-left:0;padding-left:0;gap:5px}.scene-actions button{padding-inline:6px}}
+/* arch-framed event photos, echoing the logo */
+.services .service-image{width:auto;margin:18px 18px 0;aspect-ratio:.86;border-radius:999px 999px 0 0}
+.services .service-image img{object-position:50% 60%}
+.gallery-grid .gallery-item img{aspect-ratio:.78}
+.gallery-grid .gallery-item:nth-child(odd) img{border-radius:999px 999px 0 0}
+.detail-hero .detail-photo{height:clamp(420px,46vw,660px);border-radius:999px 999px 0 0}
+@media(min-width:901px){.gallery-grid .gallery-item:nth-child(even){margin-top:48px}}
+@media(max-width:600px){.services .service-image{aspect-ratio:.95}}
+
+.shower-gallery{padding-block:0 48px}
+.shower-gallery figure{margin:0;max-width:850px}
+.shower-gallery img{display:block;width:100%;height:auto}
+.shower-gallery figcaption{margin-top:10px;color:var(--mute);font-size:14px}
