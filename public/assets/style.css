@@ -218,11 +218,6 @@ html.motion-paused .motion-enter{animation:none!important;opacity:1;transform:no
 .shower-gallery img{display:block;width:100%;height:auto}
 .shower-gallery figcaption{margin-top:10px;color:var(--mute);font-size:14px}
 
-/* Founder portrait: tall logo arch with a fine outer line, so the beige photo stands off the beige section. */
-.founder{max-width:440px;aspect-ratio:.82;border-radius:999px 999px 0 0;background:#cdb9a7;outline:1px solid #6b423d80;outline-offset:11px}
-.founder img{display:block;object-position:36% 50%}
-@media(max-width:600px){.about-grid{padding-block:56px;gap:42px}.founder{max-width:300px;outline-offset:8px}}
-
 /* Floating WhatsApp button, below the sticky header and dialogs in stacking order. */
 .whatsapp-float{position:fixed;z-index:20;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));width:58px;height:58px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 6px 18px #2b181440;transition:transform .2s}
 .whatsapp-float svg{width:32px;height:32px;fill:currentColor}
